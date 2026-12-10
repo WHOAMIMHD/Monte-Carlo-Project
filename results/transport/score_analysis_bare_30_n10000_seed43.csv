@@ -1,0 +1,5 @@
+configuration,score,input_file,histories,nonzero_histories,mean_per_source,sample_standard_error,relative_standard_error,precision_goal_met,rough_projected_total_histories
+bare,gold_capture,low_energy_bare_n10000_seed43_histories.csv,10000,0,0.0,0.0,,False,
+bare,detector_expected_count,low_energy_bare_n10000_seed43_histories.csv,10000,8,8.000000000000005e-07,2.8274369029111876e-07,0.35342961286389823,False,55517
+30,gold_capture,low_energy_30_n10000_seed43_histories.csv,10000,1,0.00010000000000000017,0.00010000000000000003,0.9999999999999987,False,444445
+30,detector_expected_count,low_energy_30_n10000_seed43_histories.csv,10000,2,1.9999999999999946e-07,1.4141428428549917e-07,0.7070714214274978,False,222200

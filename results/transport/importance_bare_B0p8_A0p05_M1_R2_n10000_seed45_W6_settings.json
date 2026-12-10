@@ -1,0 +1,19 @@
+{
+  "configuration": "bare",
+  "configuration_index": 0,
+  "seed": 45,
+  "beta": 0.8,
+  "aim_radius": 0.05,
+  "split_factor": 1,
+  "split_radius": 2.0,
+  "maximum_events": 1000000,
+  "histories": 10000,
+  "workers": 6,
+  "chunk_size": 50,
+  "wall_seconds": 56.05973440001253,
+  "temperature_K": 293.6,
+  "thermal_switch_eV": 1.0,
+  "source_weight_mean": 0.9848550168348844,
+  "source_weight_standard_error": 0.01988204227024493,
+  "seed_scheme": "[seed, configuration_index, history_id]"
+}

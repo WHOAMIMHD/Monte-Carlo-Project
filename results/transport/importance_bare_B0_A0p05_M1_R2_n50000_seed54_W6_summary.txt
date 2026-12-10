@@ -1,0 +1,77 @@
+Parallel importance-sampling comparison
+Configuration: bare
+Source histories: 50000
+Seed: 54
+Worker processes: 6
+Targeted mixture fraction beta: 0
+Aim-cylinder radius: 0.05 cm
+Splitting factor: 1
+Splitting radius: 2 cm
+H/C temperature: 293.6 K
+H/C thermal switching energy: 1 eV
+
+Original directional hit probability: 0.00035367772
+Sampled directional hit probability: 0.00035367772
+Observed fraction in aim interval: 0.00038
+Direction intersection ignores intervening collisions.
+
+Mean initial weight: 1
+SE of mean initial weight: 0
+Expected mean initial weight: 1
+Total absorbed weight: 27338
+Total escaped weight: 22662
+Their sum equals sampled source weight, not necessarily N.
+
+Source histories split: 0
+Source histories with gold paths: 34
+Source histories using endpoint lookup: 0
+Total transport loop steps: 760736
+Wall time, including worker startup and output: 461.425 s
+
+gold_capture
+  Source histories: 50000
+  Nonzero histories: 1
+  Mean per source neutron: 2.00000000e-05
+  Estimated standard error: 2.00000000e-05
+  Relative standard error: 100.000%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit: 0.0021671975
+
+gold_track_length
+  Source histories: 50000
+  Nonzero histories: 34
+  Mean per source neutron: 1.45544128e-05
+  Estimated standard error: 7.27904252e-06
+  Relative standard error: 50.013%
+  Precision goal met: False
+
+  Figure of merit: 0.0086644174
+
+gold_flight_probability
+  Source histories: 50000
+  Nonzero histories: 34
+  Mean per source neutron: 1.28106726e-05
+  Estimated standard error: 6.24965075e-06
+  Relative standard error: 48.785%
+  Precision goal met: False
+
+  Figure of merit: 0.0091060674
+
+detector
+  Source histories: 50000
+  Nonzero histories: 30
+  Mean per source neutron: 6.00000000e-07
+  Estimated standard error: 1.09512738e-07
+  Relative standard error: 18.252%
+  Precision goal met: False
+
+  Figure of merit: 0.065053658
+
+Each score includes the source importance weight.
+All descendants are grouped by original source history.
+Means are divided by N, not by the sum of weights.
+Compare FOM using the same worker count and similar machine load.
+Small numbers of contributing histories give unstable error estimates.
+Physical approximations and boundary nudges are inherited from transport.

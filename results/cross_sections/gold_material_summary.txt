@@ -1,0 +1,67 @@
+Gold material model
+Retained channels: elastic, radiative capture, inelastic
+Total cross section: sum of retained channels
+Additional reaction channels omitted
+Density: 19.3 g/cm^3
+Molar mass: 196.967 g/mol
+Density and molar-mass source: https://periodic-table.rsc.org/element/79/Gold
+Number density: 5.90085226e+22 atoms/cm^3
+Energy range: 9.9999998e-12 to 30 MeV
+
+Energy: 2.53e-08 MeV
+  Model total: 6.3140787 cm^-1
+  Mean free path: 0.15837623 cm
+  P(elastic): 7.768753%
+  P(capture): 92.231247%
+  P(inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 5e-06 MeV
+  Model total: 783.94172 cm^-1
+  Mean free path: 0.001275605 cm
+  P(elastic): 12.151685%
+  P(capture): 87.848315%
+  P(inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 0.1 MeV
+  Model total: 0.60453476 cm^-1
+  Mean free path: 1.6541646 cm
+  P(elastic): 95.642561%
+  P(capture): 3.166892%
+  P(inelastic): 1.190547%
+  Probability check passed: True
+
+Energy: 1 MeV
+  Model total: 0.33979143 cm^-1
+  Mean free path: 2.9429818 cm
+  P(elastic): 68.568399%
+  P(capture): 1.379129%
+  P(inelastic): 30.052472%
+  Probability check passed: True
+
+Energy: 2 MeV
+  Model total: 0.3919415 cm^-1
+  Mean free path: 2.5514012 cm
+  P(elastic): 65.318074%
+  P(capture): 0.798556%
+  P(inelastic): 33.883370%
+  Probability check passed: True
+
+Energy: 5 MeV
+  Model total: 0.39279249 cm^-1
+  Mean free path: 2.5458735 cm
+  P(elastic): 58.405332%
+  P(capture): 0.109877%
+  P(inelastic): 41.484791%
+  Probability check passed: True
+
+Energy: 10 MeV
+  Model total: 0.23459264 cm^-1
+  Mean free path: 4.2627084 cm
+  P(elastic): 59.230195%
+  P(capture): 0.035215%
+  P(inelastic): 40.734590%
+  Probability check passed: True
+
+All probability checks passed: True

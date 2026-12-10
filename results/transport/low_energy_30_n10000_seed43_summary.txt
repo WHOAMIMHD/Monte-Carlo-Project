@@ -1,0 +1,32 @@
+Configuration: 30
+Completed histories: 10000
+Base seed: 43
+Cross-section minimum: 9.99999975e-12 MeV
+Cross-section minimum: 9.99999975e-06 eV
+
+Histories ever below the minimum: 0 / 10000
+  Percentage: 0.000000%
+  Estimated standard error: 0.000000 percentage points
+  95% Wilson interval: [0.000000%, 0.038400%]
+
+Histories using endpoint extrapolation: 0 / 10000
+  Percentage: 0.000000%
+  Estimated standard error: 0.000000 percentage points
+  95% Wilson interval: [0.000000%, 0.038400%]
+
+Total endpoint lookup evaluations: 0
+Smallest recorded energy: 2.69682042e-11 MeV
+Escaped histories: 4395
+Absorbed histories: 5605
+
+First region where energy fell below the minimum:
+  None
+
+Absorption outcomes:
+  borated_polyethylene, B10_nalpha: 4261
+  borated_polyethylene, H1_capture: 70
+  cadmium, radiative_capture: 611
+  gold, radiative_capture: 1
+  iron, radiative_capture: 15
+  polyethylene, C12_capture: 3
+  polyethylene, H1_capture: 644

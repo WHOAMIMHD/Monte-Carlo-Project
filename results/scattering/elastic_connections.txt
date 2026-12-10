@@ -1,0 +1,61 @@
+Elastic reaction connections
+Stationary nuclei; isotropic centre-of-mass scattering in 3D
+Mass ratios use approximate mass numbers
+Natural Fe and Cd use effective mass ratios 56 and 112
+Incoming energy: 2.0 MeV
+
+gold: elastic
+  Approximate mass ratio: 197.0
+  Outgoing energy: 1.97935668 MeV
+  Outgoing direction: [-0.7726524   0.31346177  0.55204165]
+  Check passed: True
+
+polyethylene: H1_elastic
+  Approximate mass ratio: 1.0
+  Outgoing energy: 1.43799138 MeV
+  Outgoing direction: [ 0.22037303 -0.38865703  0.8946404 ]
+  Check passed: True
+
+polyethylene: C12_elastic
+  Approximate mass ratio: 12.0
+  Outgoing energy: 1.62993725 MeV
+  Outgoing direction: [ 0.64143225 -0.09113065 -0.7617479 ]
+  Check passed: True
+
+borated_polyethylene: H1_elastic
+  Approximate mass ratio: 1.0
+  Outgoing energy: 1.53277640 MeV
+  Outgoing direction: [ 0.45211079 -0.47460594  0.75521191]
+  Check passed: True
+
+borated_polyethylene: C12_elastic
+  Approximate mass ratio: 12.0
+  Outgoing energy: 1.43855681 MeV
+  Outgoing direction: [-0.63803894  0.22313861 -0.73696369]
+  Check passed: True
+
+borated_polyethylene: B10_elastic
+  Approximate mass ratio: 10.0
+  Outgoing energy: 1.77276375 MeV
+  Outgoing direction: [ 0.89371596 -0.41424144 -0.17226671]
+  Check passed: True
+
+borated_polyethylene: B11_elastic
+  Approximate mass ratio: 11.0
+  Outgoing energy: 1.84228229 MeV
+  Outgoing direction: [ 0.45586241 -0.8207715   0.34427258]
+  Check passed: True
+
+cadmium: elastic
+  Approximate mass ratio: 112.0
+  Outgoing energy: 1.96471957 MeV
+  Outgoing direction: [ 0.14696925  0.98344177 -0.10602979]
+  Check passed: True
+
+iron: elastic
+  Approximate mass ratio: 56.0
+  Outgoing energy: 1.97493478 MeV
+  Outgoing direction: [0.91540269 0.38358844 0.12205666]
+  Check passed: True
+
+All checks passed: True

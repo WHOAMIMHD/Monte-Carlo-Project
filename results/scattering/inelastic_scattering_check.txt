@@ -1,0 +1,11 @@
+Effective-level inelastic scattering check
+Example: C-12
+Model threshold: 4.812998 MeV
+Effective excitation: 4.44276738 MeV
+
+Incoming energy 4.812998 MeV: maximum energy-balance error 0.000e+00 MeV
+Incoming energy 5 MeV: maximum energy-balance error 0.000e+00 MeV
+Incoming energy 10 MeV: maximum energy-balance error 3.553e-15 MeV
+Incoming energy 20 MeV: maximum energy-balance error 7.105e-15 MeV
+
+All checks passed: True

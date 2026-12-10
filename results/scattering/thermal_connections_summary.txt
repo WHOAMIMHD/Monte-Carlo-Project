@@ -1,0 +1,22 @@
+Elastic-scattering integration checks
+Temperature: 293.6 K
+Thermal switching energy: 1 eV
+Thermal treatment: H-1 and C-12 in both polyethylene materials
+Other nuclei: stationary approximation
+Cross-section tables and particle weights unchanged
+Free-gas approximation; molecular binding omitted
+
+Checked gold, elastic: cold, thermal, switch boundary, and fast energies
+Checked polyethylene, H1_elastic: cold, thermal, switch boundary, and fast energies
+Checked polyethylene, C12_elastic: cold, thermal, switch boundary, and fast energies
+Checked borated_polyethylene, H1_elastic: cold, thermal, switch boundary, and fast energies
+Checked borated_polyethylene, C12_elastic: cold, thermal, switch boundary, and fast energies
+Checked borated_polyethylene, B10_elastic: cold, thermal, switch boundary, and fast energies
+Checked borated_polyethylene, B11_elastic: cold, thermal, switch boundary, and fast energies
+Checked cadmium, elastic: cold, thermal, switch boundary, and fast energies
+Checked iron, elastic: cold, thermal, switch boundary, and fast energies
+
+Number of checked cases: 45
+All integration checks passed: True
+These checks verify routing and valid outputs,
+not full transport accuracy or switching-energy sensitivity.

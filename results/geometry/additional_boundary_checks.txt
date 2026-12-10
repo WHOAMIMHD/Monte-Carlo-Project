@@ -1,0 +1,32 @@
+Additional boundary tracking checks
+
+From target centre through the largest moderator
+Passed: True
+  s = 0.05000000 cm: gold -> vacuum
+  s = 1.25000000 cm: vacuum -> polyethylene
+  s = 15.00000000 cm: polyethylene -> vacuum
+  s = 39.90000000 cm: vacuum -> cadmium
+  s = 40.00000000 cm: cadmium -> borated_polyethylene
+  s = 45.00000000 cm: borated_polyethylene -> iron
+  s = 55.00000000 cm: iron -> vacuum
+  s = 59.00000000 cm: vacuum -> detector
+  s = 61.00000000 cm: detector -> vacuum
+  s = 62.00000000 cm: vacuum -> outside
+
+From target centre towards the left wall
+Passed: True
+  s = 0.05000000 cm: gold -> vacuum
+  s = 39.90000000 cm: vacuum -> cadmium
+  s = 40.00000000 cm: cadmium -> borated_polyethylene
+  s = 50.00000000 cm: borated_polyethylene -> outside
+
+Upward escape from the source recess
+Passed: True
+  s = 5.00000000 cm: vacuum -> outside
+
+Oblique path from inside the iron
+Passed: True
+  s = 8.33333333 cm: iron -> vacuum
+  s = 20.00000000 cm: vacuum -> outside
+
+All checks passed: True

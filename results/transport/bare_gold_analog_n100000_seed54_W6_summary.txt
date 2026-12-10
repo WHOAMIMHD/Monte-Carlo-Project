@@ -1,0 +1,26 @@
+Bare gold | analog transport
+Source histories: 100000
+Seed: 54
+Workers: 6
+Source: isotropic; splitting factor 1
+Source histories with gold paths: 78
+Source histories using endpoint lookup: 0
+Total transport loop steps: 1475345
+Absorbed weight: 54788
+Escaped weight: 45212
+Wall time: 414.872 s
+
+sampled_capture
+  No nonzero scores observed.
+  Relative standard error and figure of merit: undetermined
+
+gold_flight_probability
+  Nonzero source histories: 78
+  Mean per source neutron: 7.72393300e-06
+  Standard error: 4.29225188e-06
+  Relative standard error: 55.571%
+  Figure of merit: 0.00780535
+
+Paired difference (collision minus flight): -7.72393300e-06
+Paired standard error: 4.29225188e-06
+FOM = 1 / (RSE^2 * wall time in seconds).

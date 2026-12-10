@@ -1,0 +1,52 @@
+Gold estimator comparison
+Configuration: 30
+Completed histories: 10000
+Seed: 43
+H/C thermal temperature: 293.6 K
+H/C thermal switching energy: 1 eV
+Particle statistical weight: 1
+Relative standard-error goal: 15%
+Histories with positive path length in gold: 4
+Histories using endpoint extrapolation: 0
+Escaped: 4395
+Absorbed: 5605
+
+Gold: binary capture
+  Source histories: 10000
+  Nonzero histories: 1
+  Mean per source neutron: 1.00000000e-04
+  Estimated standard error: 1.00000000e-04
+  Relative standard error: 100.000%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+Gold: track length
+  Source histories: 10000
+  Nonzero histories: 4
+  Mean per source neutron: 1.43650030e-04
+  Estimated standard error: 1.05765870e-04
+  Relative standard error: 73.627%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+Detector expected count
+  Source histories: 10000
+  Nonzero histories: 2
+  Mean per source neutron: 2.00000000e-07
+  Estimated standard error: 1.41414284e-07
+  Relative standard error: 70.707%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+Paired comparison: track length minus binary
+  Mean difference: 4.36500304e-05
+  Estimated standard error of difference: 1.13842246e-04
+  Too few gold-path histories for a strong comparison.
+
+Observed variance ratio, binary / track: 0.89394
+A ratio above 1 favours the track-length estimator.
+With few scoring histories, this ratio is unstable.
+
+Track scoring uses logged physical flights only.
+The existing boundary nudges remain omitted and need sensitivity checks.
+Sampling uncertainties do not include modelling error.

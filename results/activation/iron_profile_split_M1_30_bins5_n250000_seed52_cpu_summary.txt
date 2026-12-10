@@ -1,0 +1,83 @@
+Iron depth profile: selected radioactive-product production
+Configuration: 30
+Source histories: 250000
+Seed: 52
+Workers: 6
+Source: isotropic; initial weight 1
+Splitting factor on first iron entry: 1
+One split maximum; no Russian roulette
+All descendants grouped by original source history
+Depth coordinate: x - 45 cm
+Iron extent: x=45 to 55 cm
+Depth bins: 5
+H/C thermal temperature: 293.6 K
+H/C thermal switching energy: 1.0 eV
+Histories travelling in iron: 5777
+Source histories split: 0
+Histories using activation endpoint extrapolation: 0
+Histories using transport endpoint extrapolation: 8
+Total transport loop steps: 5504831
+Total absorbed weight: 139634
+Total escaped weight: 110366
+Wall time: 3593.390 s
+Parent CPU time: 10.734 CPU-s
+Worker CPU time: 8454.094 CPU-s
+Total measured CPU time: 8464.828 CPU-s
+CPU efficiency = 1 / (SE^2 * CPU seconds).
+Worker timing includes initialization and history chunks.
+Worker timing excludes startup, imports and result transfer.
+Timing includes worker startup and history CSV writing,
+but excludes final summary and figure generation.
+Bin scores: produced nuclei per original source neutron
+Uncertainties: estimated one-standard-error sampling uncertainties
+Relative standard-error goal: 15.0%
+
+Fe55
+Depth_cm | Production/source | Standard_error | RSE | Nonzero | Goal_met | FOM | CPU efficiency
+0-2 | 4.697542e-05 | 2.626137e-06 | 5.59% | 5724 | True | 8.904350e-02 | 1.712959e+07
+2-4 | 2.490770e-05 | 1.732332e-06 | 6.96% | 3991 | True | 5.753077e-02 | 3.936582e+07
+4-6 | 1.721719e-05 | 2.081111e-06 | 12.09% | 2988 | True | 1.904714e-02 | 2.727668e+07
+6-8 | 8.835024e-06 | 7.797316e-07 | 8.83% | 2365 | True | 3.572900e-02 | 1.943084e+08
+8-10 | 3.725582e-06 | 3.292148e-07 | 8.84% | 1906 | True | 3.563899e-02 | 1.089992e+09
+Whole-door production/source: 1.016609e-04
+Whole-door standard error: 5.066200e-06
+Whole-door CPU efficiency: 4.602748e+06
+Whole-door relative error: 4.98%
+Whole-door FOM: 1.120570e-01
+
+Fe59
+Depth_cm | Production/source | Standard_error | RSE | Nonzero | Goal_met | FOM | CPU efficiency
+0-2 | 2.380649e-06 | 3.766995e-07 | 15.82% | 5724 | False | 1.111466e-02 | 8.325144e+08
+2-4 | 1.742238e-06 | 3.686382e-07 | 21.16% | 3991 | False | 6.215980e-03 | 8.693229e+08
+4-6 | 1.335310e-06 | 3.660228e-07 | 27.41% | 2988 | False | 3.703766e-03 | 8.817907e+08
+6-8 | 5.510411e-07 | 1.340248e-07 | 24.32% | 2365 | False | 4.704283e-03 | 6.576757e+09
+8-10 | 1.326303e-07 | 1.781979e-08 | 13.44% | 1906 | True | 1.541614e-02 | 3.720288e+11
+Whole-door production/source: 6.141869e-06
+Whole-door standard error: 7.505072e-07
+Whole-door CPU efficiency: 2.097356e+08
+Whole-door relative error: 12.22%
+Whole-door FOM: 1.863747e-02
+
+Mn56
+Depth_cm | Production/source | Standard_error | RSE | Nonzero | Goal_met | FOM | CPU efficiency
+0-2 | 1.010170e-05 | 8.865010e-07 | 8.78% | 695 | True | 3.613482e-02 | 1.503223e+08
+2-4 | 6.364797e-06 | 7.058504e-07 | 11.09% | 437 | True | 2.262764e-02 | 2.371136e+08
+4-6 | 4.600649e-06 | 7.235295e-07 | 15.73% | 303 | False | 1.125178e-02 | 2.256677e+08
+6-8 | 3.264900e-06 | 6.752542e-07 | 20.68% | 220 | False | 6.505800e-03 | 2.590880e+08
+8-10 | 1.637555e-06 | 3.557858e-07 | 21.73% | 154 | False | 5.895358e-03 | 9.332644e+08
+Whole-door production/source: 2.596960e-05
+Whole-door standard error: 2.601803e-06
+Whole-door CPU efficiency: 1.745152e+07
+Whole-door relative error: 10.02%
+Whole-door FOM: 2.772537e-02
+
+FOM = 1 / (RSE^2 * wall_time_seconds), with RSE as a fraction.
+Compare FOM using the same worker count and similar machine load.
+Few contributing original histories can make uncertainty estimates unstable.
+No nonzero scores means uncertainty is undetermined, not zero.
+Profiles include only the three selected reaction products.
+These are production yields, not Bq or volume concentrations.
+The existing transport omits some reaction channels, including
+explicit Fe-56(n,p) collision sampling; production is a response
+evaluated on that approximate transport model.
+Single-level inelastic scattering and boundary nudges are retained.

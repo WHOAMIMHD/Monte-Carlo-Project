@@ -1,0 +1,38 @@
+Material library check
+Shared minimum energy: 9.99999975e-12 MeV
+Shared maximum energy: 20 MeV
+Ordinary-polyethylene density: provisional 0.94 g/cm^3
+Borated-polyethylene density: 1.04 g/cm^3
+
+gold
+  E = 2.53e-08 MeV: total = 6.3140787 cm^-1, passed True
+  E = 1 MeV: total = 0.33979143 cm^-1, passed True
+  E = 5 MeV: total = 0.39279249 cm^-1, passed True
+  E = 20 MeV: total = 0.20137778 cm^-1, passed True
+
+polyethylene
+  E = 2.53e-08 MeV: total = 2.6557177 cm^-1, passed True
+  E = 1 MeV: total = 0.44872769 cm^-1, passed True
+  E = 5 MeV: total = 0.18063862 cm^-1, passed True
+  E = 20 MeV: total = 0.094364293 cm^-1, passed True
+
+borated_polyethylene
+  E = 2.53e-08 MeV: total = 5.0204348 cm^-1, passed True
+  E = 1 MeV: total = 0.47684468 cm^-1, passed True
+  E = 5 MeV: total = 0.19442471 cm^-1, passed True
+  E = 20 MeV: total = 0.10177742 cm^-1, passed True
+
+cadmium
+  E = 2.53e-08 MeV: total = 115.00994 cm^-1, passed True
+  E = 1 MeV: total = 0.30241862 cm^-1, passed True
+  E = 5 MeV: total = 0.18620385 cm^-1, passed True
+  E = 20 MeV: total = 0.1344738 cm^-1, passed True
+
+iron
+  E = 2.53e-08 MeV: total = 1.1898934 cm^-1, passed True
+  E = 1 MeV: total = 0.40302436 cm^-1, passed True
+  E = 5 MeV: total = 0.29176506 cm^-1, passed True
+  E = 20 MeV: total = 0.092418995 cm^-1, passed True
+
+Vacuum check passed: True
+All checks passed: True

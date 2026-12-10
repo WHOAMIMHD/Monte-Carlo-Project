@@ -1,0 +1,32 @@
+Joint 3D elastic-scattering checks
+Stationary nuclei; isotropic centre-of-mass scattering
+Incoming energy: 2.0 MeV
+Incoming direction: [0.6 0.  0.8]
+Samples per material: 100000
+
+Hydrogen has no backward outgoing neutrons: True
+Hydrogen
+  Sample mean energy: 1.00185742 MeV
+  Theoretical mean: 1.00000000 MeV
+  Standard error of mean: 1.82056335e-03 MeV
+  Energy bounds passed: True
+  Unit directions passed: True
+  Energy conservation passed: True
+
+Carbon
+  Sample mean energy: 1.71629135 MeV
+  Theoretical mean: 1.71597633 MeV
+  Standard error of mean: 5.16896971e-04 MeV
+  Energy bounds passed: True
+  Unit directions passed: True
+  Energy conservation passed: True
+
+Iron
+  Sample mean energy: 1.93070001 MeV
+  Theoretical mean: 1.93105571 MeV
+  Standard error of mean: 1.26112247e-04 MeV
+  Energy bounds passed: True
+  Unit directions passed: True
+  Energy conservation passed: True
+
+All deterministic checks passed: True

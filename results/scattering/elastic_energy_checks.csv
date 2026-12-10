@@ -1,0 +1,4 @@
+material,approximate_mass_ratio,alpha,sample_mean_MeV,theoretical_mean_MeV,mean_standard_error_MeV,bounds_passed
+Hydrogen,1.0,0,1.00124987332,1,0.00182476634962,True
+Carbon,12.0,0.715976331361,1.71559848577,1.71597633136,0.00051879358522,True
+Iron,56.0,0.931055709449,1.93113461774,1.93105570945,0.000125779770328,True

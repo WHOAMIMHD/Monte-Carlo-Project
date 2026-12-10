@@ -1,0 +1,22 @@
+Cf-252 point-source check
+Number of source neutrons: 100000
+Random seed: 42
+Source position: (np.float64(0.0), np.float64(45.0), np.float64(0.0)) cm
+Emission: isotropic in three dimensions
+Upper energy limit: 20.0 MeV
+Energy sampling is conditional on this upper limit
+Sample mean energy: 2.1026561 MeV
+Maximum sampled energy: 19.656857 MeV
+Energy-range check passed: True
+Unit-direction check passed: True
+Source-position check passed: True
+
+Statistical isotropy diagnostics:
+  Mean d_x: 0.000128 (expected 0, standard error 0.001826)
+  Mean d_x^2: 0.333744 (expected 1/3, standard error 0.000943)
+  Mean d_y: 0.001427 (expected 0, standard error 0.001826)
+  Mean d_y^2: 0.333415 (expected 1/3, standard error 0.000943)
+  Mean d_z: 0.000091 (expected 0, standard error 0.001826)
+  Mean d_z^2: 0.332841 (expected 1/3, standard error 0.000943)
+
+All deterministic checks passed: True

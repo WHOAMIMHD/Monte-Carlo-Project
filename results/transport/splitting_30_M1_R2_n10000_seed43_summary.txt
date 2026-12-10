@@ -1,0 +1,65 @@
+Single-stage particle splitting
+Configuration: 30
+Source histories: 10000
+Seed: 43
+Splitting factor: 1
+Splitting cylinder radius: 2 cm
+H/C temperature: 293.6 K
+H/C thermal switching energy: 1 eV
+Source histories split: 0
+Source histories with a gold path: 4
+Source histories using endpoint lookup: 0
+Total transport loop steps: 219669
+Total absorbed weight: 5605
+Total escaped weight: 4395
+Runtime: 242.030 seconds
+
+gold_capture
+  Source histories: 10000
+  Nonzero histories: 1
+  Mean per source neutron: 1.00000000e-04
+  Estimated standard error: 1.00000000e-04
+  Relative standard error: 100.000%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit 1/(RSE^2 * seconds): 0.00413172
+
+gold_track_length
+  Source histories: 10000
+  Nonzero histories: 4
+  Mean per source neutron: 1.43650030e-04
+  Estimated standard error: 1.05765870e-04
+  Relative standard error: 73.627%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit 1/(RSE^2 * seconds): 0.0076217
+
+gold_flight_probability
+  Source histories: 10000
+  Nonzero histories: 4
+  Mean per source neutron: 1.18450191e-04
+  Estimated standard error: 8.05324241e-05
+  Relative standard error: 67.988%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit 1/(RSE^2 * seconds): 0.00893843
+
+detector
+  Source histories: 10000
+  Nonzero histories: 2
+  Mean per source neutron: 2.00000000e-07
+  Estimated standard error: 1.41414284e-07
+  Relative standard error: 70.707%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit 1/(RSE^2 * seconds): 0.00826427
+
+Higher figure of merit indicates better measured precision per time.
+Few scoring histories make this comparison provisional.
+All descendants are grouped into their original source history.
+One split maximum; no Russian roulette.
+Existing physical and boundary-nudge approximations are retained.

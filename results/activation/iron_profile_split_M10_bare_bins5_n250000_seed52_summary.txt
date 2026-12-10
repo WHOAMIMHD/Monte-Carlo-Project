@@ -1,0 +1,74 @@
+Iron depth profile: selected radioactive-product production
+Configuration: bare
+Source histories: 250000
+Seed: 52
+Workers: 6
+Source: isotropic; initial weight 1
+Splitting factor on first iron entry: 10
+One split maximum; no Russian roulette
+All descendants grouped by original source history
+Depth coordinate: x - 45 cm
+Iron extent: x=45 to 55 cm
+Depth bins: 5
+H/C thermal temperature: 293.6 K
+H/C thermal switching energy: 1.0 eV
+Histories travelling in iron: 5700
+Source histories split: 5700
+Histories using activation endpoint extrapolation: 0
+Histories using transport endpoint extrapolation: 1
+Total transport loop steps: 4839254
+Total absorbed weight: 136600.7
+Total escaped weight: 113399.3
+Wall time: 1968.894 s
+Timing includes worker startup and history CSV writing,
+but excludes final summary and figure generation.
+Bin scores: produced nuclei per original source neutron
+Uncertainties: estimated one-standard-error sampling uncertainties
+Relative standard-error goal: 15.0%
+
+Fe55
+Depth_cm | Production/source | Standard_error | RSE | Nonzero | Goal_met | FOM
+0-2 | 4.531532e-05 | 1.281312e-06 | 2.83% | 5697 | True | 6.352689e-01
+2-4 | 2.620967e-05 | 7.851958e-07 | 3.00% | 5666 | True | 5.659066e-01
+4-6 | 1.586248e-05 | 5.137247e-07 | 3.24% | 5537 | True | 4.842377e-01
+6-8 | 8.859193e-06 | 3.095839e-07 | 3.49% | 5289 | True | 4.159194e-01
+8-10 | 4.252864e-06 | 1.779902e-07 | 4.19% | 5006 | True | 2.899667e-01
+Whole-door production/source: 1.004995e-04
+Whole-door standard error: 2.504977e-06
+Whole-door relative error: 2.49%
+Whole-door FOM: 8.175195e-01
+
+Fe59
+Depth_cm | Production/source | Standard_error | RSE | Nonzero | Goal_met | FOM
+0-2 | 2.044906e-06 | 1.383572e-07 | 6.77% | 5697 | True | 1.109484e-01
+2-4 | 1.364280e-06 | 8.604256e-08 | 6.31% | 5666 | True | 1.276904e-01
+4-6 | 9.633578e-07 | 9.354423e-08 | 9.71% | 5537 | True | 5.386650e-02
+6-8 | 5.874846e-07 | 6.524326e-08 | 11.11% | 5289 | True | 4.118123e-02
+8-10 | 2.140639e-07 | 2.706269e-08 | 12.64% | 5006 | True | 3.177769e-02
+Whole-door production/source: 5.174092e-06
+Whole-door standard error: 2.486184e-07
+Whole-door relative error: 4.81%
+Whole-door FOM: 2.199781e-01
+
+Mn56
+Depth_cm | Production/source | Standard_error | RSE | Nonzero | Goal_met | FOM
+0-2 | 1.017420e-05 | 8.829519e-07 | 8.68% | 701 | True | 6.743790e-02
+2-4 | 6.671595e-06 | 6.049461e-07 | 9.07% | 696 | True | 6.177370e-02
+4-6 | 4.467030e-06 | 4.559279e-07 | 10.21% | 675 | True | 4.875543e-02
+6-8 | 2.891864e-06 | 3.495572e-07 | 12.09% | 643 | True | 3.476136e-02
+8-10 | 1.724047e-06 | 2.068160e-07 | 12.00% | 593 | True | 3.529452e-02
+Whole-door production/source: 2.592874e-05
+Whole-door standard error: 2.353363e-06
+Whole-door relative error: 9.08%
+Whole-door FOM: 6.165415e-02
+
+FOM = 1 / (RSE^2 * wall_time_seconds), with RSE as a fraction.
+Compare FOM using the same worker count and similar machine load.
+Few contributing original histories can make uncertainty estimates unstable.
+No nonzero scores means uncertainty is undetermined, not zero.
+Profiles include only the three selected reaction products.
+These are production yields, not Bq or volume concentrations.
+The existing transport omits some reaction channels, including
+explicit Fe-56(n,p) collision sampling; production is a response
+evaluated on that approximate transport model.
+Single-level inelastic scattering and boundary nudges are retained.

@@ -1,0 +1,16 @@
+Au-197 capture interpolation verification
+Input: D:\m2\MonteCarloPro\E4R19604_e4\Au197_capture_pointwise.txt
+Interpolation: linear between distinct energies
+At repeated energies: last listed value
+Number of original rows: 20330
+Repeated adjacent energies: 2
+Repeated pairs with different values: 2
+Energy range: 9.99999975e-06 to 30000000 eV
+Node check passed: True
+Interior interpolation check passed: True
+Out-of-range rejection passed: True
+All checks passed: True
+
+Discontinuities in the supplied table:
+E = 2000 eV: 0.135326 -> 3.6802 barns
+E = 100000 eV: 0.32445 -> 0.324444 barns

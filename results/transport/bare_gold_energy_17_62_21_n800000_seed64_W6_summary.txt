@@ -1,0 +1,36 @@
+Bare gold | stratified isotropic source | bare_gold_energy_17_62_21_n800000_seed64_W6
+Analog transport, unit initial weight, no splitting
+Seed: 64; workers: 6
+Energy boundaries (MeV): (0.0, 1.097598729126815, 2.383284760512317, 20.0)
+Histories by band (low, middle, high): [136000, 496000, 168000]
+Physical probability of each band: 1/3
+Source histories with gold paths: 514
+Source histories with endpoint lookup: 2
+Total transport loop steps: 11849703
+Wall time: 4233.153 s
+Parent CPU: 8.531 CPU-s
+Worker initialization and chunks: 17921.656 CPU-s
+Total measured CPU: 17930.188 CPU-s
+Worker CPU excludes startup, imports and result transfer.
+
+sampled_capture
+  low: N=136000, nonzero=1, conditional mean=7.352941176e-06, weighted contribution=2.450980392e-06
+  middle: N=496000, nonzero=2, conditional mean=4.032258065e-06, weighted contribution=1.344086022e-06
+  high: N=168000, nonzero=3, conditional mean=1.785714286e-05, weighted contribution=5.952380952e-06
+  Combined mean per isotropic source neutron: 9.747447366e-06
+  Estimated standard error: 4.326745399e-06
+  Relative standard error: 44.388%
+  15% RSE goal met: False
+  Wall efficiency: 1.2618665e+07
+  CPU efficiency: 2.9791508e+06
+
+gold_flight_probability
+  low: N=136000, nonzero=87, conditional mean=1.485950648e-05, weighted contribution=4.953168827e-06
+  middle: N=496000, nonzero=315, conditional mean=1.006623076e-05, weighted contribution=3.355410254e-06
+  high: N=168000, nonzero=112, conditional mean=1.360131530e-05, weighted contribution=4.533771766e-06
+  Combined mean per isotropic source neutron: 1.284235085e-05
+  Estimated standard error: 3.657874071e-06
+  Relative standard error: 28.483%
+  15% RSE goal met: False
+  Wall efficiency: 1.7655441e+07
+  CPU efficiency: 4.1682875e+06

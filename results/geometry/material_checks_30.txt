@@ -1,0 +1,11 @@
+Material checks for configuration: 30
+Target centre: (0.0, 0.0) cm -> gold
+Source: (0.0, 45.0) cm -> vacuum
+Moderator location: (2.0, 0.0) cm -> polyethylene
+Cavity vacuum: (20.0, 0.0) cm -> vacuum
+Cadmium lining: (39.95, 0.0) cm -> cadmium
+Hatch polyethylene: (42.0, 0.0) cm -> borated_polyethylene
+Iron: (50.0, 0.0) cm -> iron
+External vacuum: (57.0, 0.0) cm -> vacuum
+Detector centre: (60.0, 0.0) cm -> detector
+Beyond escape boundary: (63.0, 0.0) cm -> outside

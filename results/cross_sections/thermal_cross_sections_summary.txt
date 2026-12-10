@@ -1,0 +1,31 @@
+Elastic-table comparison with constant-XS free-gas model
+Assumed temperature: 293.6 K
+Reference energy: 1 eV
+Model normalization matches the table at the reference energy.
+Agreement is a consistency check, not proof of data temperature.
+No transport files or cross sections are modified.
+
+H1_elastic
+  Inferred constant sigma_0: 20.436997 barns
+  Energy_eV | Table_b | Free_gas_b | Difference
+        1e-05 |    1159.66 |     1160.1 | -0.03752%
+       0.0001 |    367.481 |    367.289 | +0.05226%
+        0.001 |     117.49 |    117.517 | -0.02243%
+         0.01 |    41.3509 |    41.3325 | +0.04457%
+       0.0253 |    30.0683 |    30.0754 | -0.02344%
+          0.1 |    23.0392 |    23.0202 | +0.08252%
+            1 |    20.6955 |    20.6955 | +0.00000%
+  Largest absolute relative difference at checked energies: 0.08252%
+
+C12_elastic
+  Inferred constant sigma_0: 4.7523399 barns
+  Energy_eV | Table_b | Free_gas_b | Difference
+        1e-05 |     78.207 |     77.987 | +0.28216%
+       0.0001 |    25.1003 |    25.0102 | +0.36018%
+        0.001 |    8.98824 |    8.96274 | +0.28448%
+         0.01 |    5.25705 |    5.25317 | +0.07383%
+       0.0253 |    4.94748 |    4.95036 | -0.05810%
+          0.1 |    4.80151 |    4.80244 | -0.01936%
+            1 |    4.75735 |    4.75735 | +0.00000%
+  Largest absolute relative difference at checked energies: 0.36018%
+

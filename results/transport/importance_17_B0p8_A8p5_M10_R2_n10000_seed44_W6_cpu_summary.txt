@@ -1,0 +1,86 @@
+Parallel importance-sampling comparison
+Configuration: 17
+Source histories: 10000
+Seed: 44
+Worker processes: 6
+Targeted mixture fraction beta: 0.8
+Aim-cylinder radius: 8.5 cm
+Splitting factor: 10
+Splitting radius: 2 cm
+H/C temperature: 293.6 K
+H/C thermal switching energy: 1 eV
+
+Original directional hit probability: 0.060488601
+Sampled directional hit probability: 0.81209772
+Observed fraction in aim interval: 0.807
+Direction intersection ignores intervening collisions.
+
+Mean initial weight: 1.0251089
+SE of mean initial weight: 0.019439668
+Expected mean initial weight: 1
+Total absorbed weight: 5721.070638
+Total escaped weight: 4530.018363
+Their sum equals sampled source weight, not necessarily N.
+
+Source histories split: 1402
+Source histories with gold paths: 495
+Source histories using endpoint lookup: 6
+Total transport loop steps: 1392103
+Wall time, including worker startup and output: 399.063 s
+Parent batch CPU time: 0.219 CPU-s
+Worker CPU time (initialization and chunks): 1893.391 CPU-s
+Total measured CPU time: 1893.609 CPU-s
+Worker timing excludes startup, imports and result transfer.
+CPU efficiency = 1 / (SE^2 * measured CPU seconds).
+
+gold_capture
+  Source histories: 10000
+  Nonzero histories: 182
+  Mean per source neutron: 2.45244554e-04
+  Estimated standard error: 7.15727240e-05
+  Relative standard error: 29.184%
+  Precision goal met: False
+
+  Figure of merit: 0.029421317
+  CPU efficiency: 103089.52
+
+gold_track_length
+  Source histories: 10000
+  Nonzero histories: 495
+  Mean per source neutron: 1.96130833e-04
+  Estimated standard error: 3.75370183e-05
+  Relative standard error: 19.139%
+  Precision goal met: False
+
+  Figure of merit: 0.068411744
+  CPU efficiency: 374791.78
+
+gold_flight_probability
+  Source histories: 10000
+  Nonzero histories: 495
+  Mean per source neutron: 2.06840058e-04
+  Estimated standard error: 4.80699141e-05
+  Relative standard error: 23.240%
+  Precision goal met: False
+
+  Figure of merit: 0.046396057
+  CPU efficiency: 228540.36
+
+detector
+  Source histories: 10000
+  Nonzero histories: 3
+  Mean per source neutron: 1.56417212e-08
+  Estimated standard error: 1.05593538e-08
+  Relative standard error: 67.508%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit: 0.0054986093
+  CPU efficiency: 4.7362533e+12
+
+Each score includes the source importance weight.
+All descendants are grouped by original source history.
+Means are divided by N, not by the sum of weights.
+Compare FOM using the same worker count and similar machine load.
+Small numbers of contributing histories give unstable error estimates.
+Physical approximations and boundary nudges are inherited from transport.

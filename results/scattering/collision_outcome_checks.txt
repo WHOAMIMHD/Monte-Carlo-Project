@@ -1,0 +1,35 @@
+Collision outcome checks
+Actual energy is used for scattering kinematics
+Lookup energy is used for cross-section validation
+
+gold, elastic: passed True
+gold, radiative_capture: passed True
+gold, inelastic: passed True
+polyethylene, H1_elastic: passed True
+polyethylene, H1_capture: passed True
+polyethylene, C12_elastic: passed True
+polyethylene, C12_capture: passed True
+polyethylene, C12_inelastic: passed True
+borated_polyethylene, H1_elastic: passed True
+borated_polyethylene, H1_capture: passed True
+borated_polyethylene, C12_elastic: passed True
+borated_polyethylene, C12_capture: passed True
+borated_polyethylene, C12_inelastic: passed True
+borated_polyethylene, B10_elastic: passed True
+borated_polyethylene, B10_capture: passed True
+borated_polyethylene, B10_nalpha: passed True
+borated_polyethylene, B11_elastic: passed True
+borated_polyethylene, B11_capture: passed True
+borated_polyethylene, B11_inelastic: passed True
+cadmium, elastic: passed True
+cadmium, radiative_capture: passed True
+cadmium, inelastic: passed True
+iron, elastic: passed True
+iron, radiative_capture: passed True
+iron, inelastic: passed True
+
+Actual low energy: 9.99999975e-13 MeV
+Cross-section lookup energy: 9.99999975e-12 MeV
+Scattered energy: 9.51974591e-13 MeV
+Low-energy separation check passed: True
+All checks passed: True

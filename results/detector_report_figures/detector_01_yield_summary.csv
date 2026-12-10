@@ -1,0 +1,3 @@
+Configuration,Source histories,Counts per million,SE per million,RSE (%),Measured CPU seconds,CPU efficiency using SE per source neutron
+Bare,100000,1.588778,0.237466,14.946,5314.219,3.337015e+09
+30 cm,150000,1.550746,0.196902,12.697,10023.391,2.573259e+09

@@ -1,0 +1,35 @@
+Detector next-event comparison | configuration bare
+Source histories: 100000; seed: 66; workers: 6
+Isotropic source; first front-passage split x10
+Histories split: 9459
+Histories using endpoint lookup in physical transport: 0
+Transport steps: 3212329
+Wall time: 1080.835 s
+Parent CPU: 0.891 CPU-s
+Worker initialization and chunks: 5313.328 CPU-s
+Total measured CPU: 5314.219 CPU-s
+Ordinary first-entry tally
+  Nonzero source histories: 409
+  Mean per source neutron: 1.122000000e-06
+  Estimated standard error: 2.661693439e-07
+  Relative standard error: 23.723%
+  15% RSE goal met: False
+  Wall efficiency using paired-run cost: 1.3059437e+10
+  CPU efficiency using paired-run cost: 2.6561005e+09
+Sampled-direction next-event tally
+  Nonzero source histories: 11317
+  Mean per source neutron: 1.588777711e-06
+  Estimated standard error: 2.374658788e-07
+  Relative standard error: 14.946%
+  15% RSE goal met: True
+  Wall efficiency using paired-run cost: 1.6407336e+10
+  CPU efficiency using paired-run cost: 3.3370149e+09
+Paired difference (next-event minus ordinary): 4.667777111e-07
+SE of paired difference: 2.074698375e-07
+Band contributions per million original source neutrons, with one SE:
+  ordinary thermal: 0 +/- 0; nonzero histories=0
+  ordinary middle: 0.7 +/- 0.26456719; nonzero histories=7
+  ordinary fast: 0.422 +/- 0.021359394; nonzero histories=404
+  next-event thermal: 0.094540572 +/- 0.069466594; nonzero histories=960
+  next-event middle: 1.0481885 +/- 0.22521916; nonzero histories=3495
+  next-event fast: 0.44604864 +/- 0.015766687; nonzero histories=9795

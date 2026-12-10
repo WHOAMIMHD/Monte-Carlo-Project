@@ -1,0 +1,102 @@
+Natural-iron transport model
+Cross-section library: JENDL-3.2
+Density: 7.87 g/cm^3
+Molar mass: 55.845 g/mol
+Material-property reference: https://periodic-table.rsc.org/element/26/iron
+Number density: 8.48674864e+22 atoms/cm^3
+Supported range: 9.9999998e-12 to 20 MeV
+Model total: elastic + radiative capture + inelastic
+Additional reaction channels omitted
+Radioactive-isotope production tally remains to be defined
+
+Energy: 2.53e-08 MeV
+  Model total: 1.1898934 cm^-1
+  Mean free path: 0.84041141 cm
+  Uncollided transmission through 10 cm: 6.797646e-06
+  P(elastic): 81.813701%
+  P(radiative_capture): 18.186299%
+  P(inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 1e-06 MeV
+  Model total: 0.99968677 cm^-1
+  Mean free path: 1.0003133 cm
+  Uncollided transmission through 10 cm: 4.5542359e-05
+  P(elastic): 96.553563%
+  P(radiative_capture): 3.446437%
+  P(inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 0.01 MeV
+  Model total: 0.58612681 cm^-1
+  Mean free path: 1.7061155 cm
+  Uncollided transmission through 10 cm: 0.0028476304
+  P(elastic): 99.953489%
+  P(radiative_capture): 0.046511%
+  P(inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 0.1 MeV
+  Model total: 0.26943882 cm^-1
+  Mean free path: 3.7114177 cm
+  Uncollided transmission through 10 cm: 0.067583719
+  P(elastic): 99.761930%
+  P(radiative_capture): 0.020254%
+  P(inelastic): 0.217817%
+  Probability check passed: True
+
+Energy: 0.5 MeV
+  Model total: 0.23025871 cm^-1
+  Mean free path: 4.3429411 cm
+  Uncollided transmission through 10 cm: 0.099999803
+  P(elastic): 99.127990%
+  P(radiative_capture): 0.194976%
+  P(inelastic): 0.677034%
+  Probability check passed: True
+
+Energy: 1 MeV
+  Model total: 0.40302436 cm^-1
+  Mean free path: 2.4812396 cm
+  Uncollided transmission through 10 cm: 0.017770001
+  P(elastic): 77.113928%
+  P(radiative_capture): 0.064584%
+  P(inelastic): 22.821488%
+  Probability check passed: True
+
+Energy: 2 MeV
+  Model total: 0.21646067 cm^-1
+  Mean free path: 4.619777 cm
+  Uncollided transmission through 10 cm: 0.11479508
+  P(elastic): 72.249209%
+  P(radiative_capture): 0.108054%
+  P(inelastic): 27.642737%
+  Probability check passed: True
+
+Energy: 5 MeV
+  Model total: 0.29176506 cm^-1
+  Mean free path: 3.4274152 cm
+  Uncollided transmission through 10 cm: 0.054060548
+  P(elastic): 60.417754%
+  P(radiative_capture): 0.041768%
+  P(inelastic): 39.540477%
+  Probability check passed: True
+
+Energy: 10 MeV
+  Model total: 0.2485845 cm^-1
+  Mean free path: 4.0227769 cm
+  Uncollided transmission through 10 cm: 0.083255173
+  P(elastic): 54.197380%
+  P(radiative_capture): 0.019321%
+  P(inelastic): 45.783299%
+  Probability check passed: True
+
+Energy: 20 MeV
+  Model total: 0.092418995 cm^-1
+  Mean free path: 10.820286 cm
+  Uncollided transmission through 10 cm: 0.39685276
+  P(elastic): 72.913368%
+  P(radiative_capture): 0.000459%
+  P(inelastic): 27.086172%
+  Probability check passed: True
+
+All checks passed: True

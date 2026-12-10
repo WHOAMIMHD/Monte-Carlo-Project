@@ -1,0 +1,56 @@
+Thermal elastic-scattering checks
+Free gas; constant microscopic elastic XS; isotropic CM
+Temperature: 293.6 K
+kT: 0.02530049 eV
+Independent collisions per case: 20000
+Particle statistical weight: unchanged
+
+A=1; incoming energy=1e-08 eV
+  Mean outgoing energy: 0.025238926 eV
+  Energy-gain fraction: 100.0000%
+  Maximum relative energy error: 6.640e-16
+  Maximum relative momentum error: 2.060e-16
+  Kinematic checks passed: True
+  Near-zero incident-energy limit:
+    Expected mean: 0.02530049 eV
+    Sample standard error: 1.783e-04 eV
+
+A=1; incoming energy=0.0253 eV
+  Mean outgoing energy: 0.03511614 eV
+  Energy-gain fraction: 57.3200%
+  Maximum relative energy error: 8.579e-16
+  Maximum relative momentum error: 1.520e-16
+  Kinematic checks passed: True
+
+A=1; incoming energy=1 eV
+  Mean outgoing energy: 0.51961607 eV
+  Energy-gain fraction: 2.4400%
+  Maximum relative energy error: 6.295e-16
+  Maximum relative momentum error: 1.642e-16
+  Kinematic checks passed: True
+
+A=12; incoming energy=1e-08 eV
+  Mean outgoing energy: 0.0072054664 eV
+  Energy-gain fraction: 100.0000%
+  Maximum relative energy error: 8.929e-16
+  Maximum relative momentum error: 2.695e-16
+  Kinematic checks passed: True
+  Near-zero incident-energy limit:
+    Expected mean: 0.0071859381 eV
+    Sample standard error: 5.119e-05 eV
+
+A=12; incoming energy=0.0253 eV
+  Mean outgoing energy: 0.028865962 eV
+  Energy-gain fraction: 55.7100%
+  Maximum relative energy error: 9.573e-16
+  Maximum relative momentum error: 3.582e-16
+  Kinematic checks passed: True
+
+A=12; incoming energy=1 eV
+  Mean outgoing energy: 0.86541924 eV
+  Energy-gain fraction: 8.8400%
+  Maximum relative energy error: 1.044e-15
+  Maximum relative momentum error: 3.962e-16
+  Kinematic checks passed: True
+
+All kinematic checks passed: True

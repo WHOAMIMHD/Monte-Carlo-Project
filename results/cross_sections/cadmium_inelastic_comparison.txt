@@ -1,0 +1,26 @@
+Natural-cadmium inelastic comparison
+Selected library: ENDF/B-VI
+Inelastic threshold: 0.299967312 MeV
+Threshold check passed: True
+Shared range: 9.99999975e-12 to 20 MeV
+Negative residuals beyond numerical tolerance: 446
+Minimum residual: -8.44510714e-03 barns
+Energy there: 395.186035 eV
+Maximum residual: 1.66140000e+00 barns
+Energy there: 15000000 eV
+Minimum relative residual: -0.00789837%
+Energy there: 1122.9303 eV
+Maximum relative residual: 36.51428571%
+Energy there: 15000000 eV
+
+Selected energies:
+Energy_MeV | Original_other_b | Inelastic_b | Remaining_b | Remaining/total
+2.53e-08 | 4.5000002e-05 | 0 | 4.5000002e-05 | 0.000002%
+1e-06 | 9.4580271e-07 | 0 | 9.4580271e-07 | 0.000004%
+0.1 | -1.3277071e-07 | 0 | -1.3277071e-07 | -0.000002%
+0.5 | 0.17499904 | 0.175 | -9.5778943e-07 | -0.000013%
+1 | 1.07 | 1.07 | 3.2308977e-08 | 0.000000%
+2 | 1.7199994 | 1.72 | -5.8194719e-07 | -0.000011%
+5 | 2.1212 | 2.121 | 0.0002 | 0.005000%
+10 | 2.0068 | 1.717 | 0.2898 | 6.646789%
+20 | 1.9584 | 0.297 | 1.6614 | 36.514286%

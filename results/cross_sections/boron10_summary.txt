@@ -1,0 +1,40 @@
+B-10 cross-section inspection
+
+Total
+  Number of rows: 1181
+  Energy range: 9.99999975e-06 to 20000000 eV
+  Repeated adjacent energies: 0
+Elastic
+  Number of rows: 263
+  Energy range: 9.99999975e-06 to 20000000 eV
+  Repeated adjacent energies: 0
+Radiative capture
+  Number of rows: 325
+  Energy range: 9.99999975e-06 to 20000000 eV
+  Repeated adjacent energies: 0
+(n,alpha)
+  Number of rows: 500
+  Energy range: 9.99999975e-06 to 20000000 eV
+  Repeated adjacent energies: 0
+
+Shared range: 9.99999975e-12 to 20 MeV
+Negative residuals beyond numerical tolerance: 0
+Minimum residual: 2.87195315e-05 barns
+Energy there: 4472.41846 eV
+Maximum residual: 5.54373401e-01 barns
+Energy there: 9000000 eV
+Minimum relative residual: 0.00018005%
+Energy there: 21.8174114 eV
+Maximum relative residual: 37.36996908%
+Energy there: 9000000 eV
+
+Selected energies:
+Energy_MeV | Total_b | Elastic_b | Capture_b | Nalpha_b | Remaining/total
+2.53e-08 | 3846.7571 | 2.193695 | 0.39606 | 3844.1599 | 0.000193%
+1e-06 | 614.17203 | 2.0919258 | 0.063046873 | 612.0159 | 0.000190%
+0.1 | 4.868198 | 2.8837973 | 0.00019616312 | 1.9838943 | 0.006372%
+1 | 2.53389 | 2.3058633 | 6.2e-05 | 0.22042 | 0.297750%
+2 | 2.051638 | 1.413793 | 5.8699817e-05 | 0.48948 | 7.228678%
+5 | 1.534513 | 0.98771204 | 4.8799267e-05 | 0.165506 | 24.844766%
+10 | 1.492694 | 0.91239796 | 3.229835e-05 | 0.050312 | 35.503040%
+20 | 1.41097 | 0.935842 | 0 | 0.029981 | 31.549005%

@@ -1,0 +1,22 @@
+{
+  "configuration": "30",
+  "source_histories": 50000,
+  "seed": 56,
+  "workers": 6,
+  "chunk_size": 100,
+  "source": "isotropic",
+  "split_factor": 1,
+  "detector_scoring_histories": 24,
+  "transport_endpoint_histories": 1,
+  "total_transport_steps": 1093821,
+  "detector_counts_per_source": 4.799999999999992e-07,
+  "standard_error": 9.795705136271875e-08,
+  "relative_standard_error": 0.2040771903389977,
+  "relative_standard_error_goal_met": false,
+  "wall_seconds": 640.3007191000506,
+  "parent_cpu_seconds": 0.375,
+  "worker_chunk_cpu_seconds": 1617.375,
+  "measured_cpu_seconds": 1617.75,
+  "wall_efficiency": 162758846329.0381,
+  "measured_cpu_efficiency": 64419475409.90741
+}

@@ -1,0 +1,19 @@
+Polyethylene reaction-channel comparison
+Composition approximation: H-1 and C-12
+Atomic ratio H:C = 2:1
+Retained hydrogen channels: elastic and capture
+Retained carbon channels: elastic, capture, and inelastic
+Shared range: 9.9999998e-12 to 20 MeV
+
+Energy_MeV | Remaining fraction of mixture total
+       0.1 | -0.000000%
+         1 | 0.000000%
+         2 | -0.000031%
+         5 | -0.000012%
+         8 | 3.112337%
+        10 | 5.330175%
+        15 | 1.933699%
+        20 | 5.438177%
+
+Maximum remaining fraction: 8.480478%
+Energy there: 9.254 MeV

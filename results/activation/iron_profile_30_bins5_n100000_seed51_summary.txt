@@ -1,0 +1,58 @@
+Iron depth profile: selected radioactive-product production
+Configuration: 30
+Source histories: 100000
+Seed: 51
+Workers: 6
+Source: isotropic; no splitting; unit weight
+Depth coordinate: x - 45 cm
+Iron extent: x=45 to 55 cm
+Depth bins: 5
+H/C thermal temperature: 293.6 K
+H/C thermal switching energy: 1 eV
+Histories travelling in iron: 2211
+Histories using activation endpoint extrapolation: 0
+Histories using transport endpoint extrapolation: 2
+Wall time: 580.481 s
+Bin scores: produced nuclei per original source neutron
+Uncertainties: estimated one-standard-error sampling uncertainties
+
+Fe55
+Depth_cm | Production/source | Standard_error | RSE | Nonzero
+0-2 | 4.388240e-05 | 3.587362e-06 | 8.17% | 2199
+2-4 | 2.450743e-05 | 2.364904e-06 | 9.65% | 1543
+4-6 | 1.435452e-05 | 1.602159e-06 | 11.16% | 1178
+6-8 | 8.248539e-06 | 1.067993e-06 | 12.95% | 936
+8-10 | 4.614818e-06 | 1.136261e-06 | 24.62% | 758
+Whole-door production/source: 9.560770e-05
+Whole-door standard error: 6.775983e-06
+Whole-door relative error: 7.09%
+
+Fe59
+Depth_cm | Production/source | Standard_error | RSE | Nonzero
+0-2 | 1.558399e-06 | 1.520141e-07 | 9.75% | 2199
+2-4 | 1.231015e-06 | 4.356903e-07 | 35.39% | 1543
+4-6 | 6.486219e-07 | 1.469676e-07 | 22.66% | 1178
+6-8 | 2.548570e-07 | 3.673211e-08 | 14.41% | 936
+8-10 | 1.420037e-07 | 4.782443e-08 | 33.68% | 758
+Whole-door production/source: 3.834896e-06
+Whole-door standard error: 5.199708e-07
+Whole-door relative error: 13.56%
+
+Mn56
+Depth_cm | Production/source | Standard_error | RSE | Nonzero
+0-2 | 1.301341e-05 | 2.007980e-06 | 15.43% | 258
+2-4 | 1.095695e-05 | 2.046669e-06 | 18.68% | 176
+4-6 | 6.787809e-06 | 1.447021e-06 | 21.32% | 117
+6-8 | 4.518997e-06 | 1.416747e-06 | 31.35% | 84
+8-10 | 1.232443e-06 | 3.706022e-07 | 30.07% | 59
+Whole-door production/source: 3.650960e-05
+Whole-door standard error: 6.033137e-06
+Whole-door relative error: 16.52%
+
+No nonzero scores means uncertainty is undetermined, not zero.
+Profiles include only the three selected reaction products.
+These are production yields, not Bq or volume concentrations.
+The existing transport omits some reaction channels, including
+explicit Fe-56(n,p) collision sampling; production is a response
+evaluated on that approximate transport model.
+Single-level inelastic scattering and boundary nudges are retained.

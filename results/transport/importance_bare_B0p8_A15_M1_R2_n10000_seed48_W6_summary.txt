@@ -1,0 +1,79 @@
+Parallel importance-sampling comparison
+Configuration: bare
+Source histories: 10000
+Seed: 48
+Worker processes: 6
+Targeted mixture fraction beta: 0.8
+Aim-cylinder radius: 15 cm
+Splitting factor: 1
+Splitting radius: 2 cm
+H/C temperature: 293.6 K
+H/C thermal switching energy: 1 eV
+
+Original directional hit probability: 0.10817345
+Sampled directional hit probability: 0.82163469
+Observed fraction in aim interval: 0.83
+Direction intersection ignores intervening collisions.
+
+Mean initial weight: 0.95927479
+SE of mean initial weight: 0.01828801
+Expected mean initial weight: 1
+Total absorbed weight: 5236.070969
+Total escaped weight: 4356.676976
+Their sum equals sampled source weight, not necessarily N.
+
+Source histories split: 0
+Source histories with gold paths: 23
+Source histories using endpoint lookup: 0
+Total transport loop steps: 193943
+Wall time, including worker startup and output: 55.989 s
+
+gold_capture
+  Source histories: 10000
+  Nonzero histories: 0
+  Mean per source neutron: 0.00000000e+00
+  No nonzero scores observed.
+  Relative uncertainty: undetermined
+  Precision goal met: False
+
+  Figure of merit: undetermined
+
+gold_track_length
+  Source histories: 10000
+  Nonzero histories: 23
+  Mean per source neutron: 5.48059752e-06
+  Estimated standard error: 3.69944515e-06
+  Relative standard error: 67.501%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit: 0.03919962
+
+gold_flight_probability
+  Source histories: 10000
+  Nonzero histories: 23
+  Mean per source neutron: 4.39304592e-06
+  Estimated standard error: 2.84639920e-06
+  Relative standard error: 64.793%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit: 0.042544075
+
+detector
+  Source histories: 10000
+  Nonzero histories: 7
+  Mean per source neutron: 1.55266255e-06
+  Estimated standard error: 8.66329794e-07
+  Relative standard error: 55.796%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit: 0.057370267
+
+Each score includes the source importance weight.
+All descendants are grouped by original source history.
+Means are divided by N, not by the sum of weights.
+Compare FOM using the same worker count and similar machine load.
+Small numbers of contributing histories give unstable error estimates.
+Physical approximations and boundary nudges are inherited from transport.

@@ -1,0 +1,21 @@
+Circle intersection checks; distances in cm
+Towards detector from x=57
+  Calculated: (2.0, 4.0)
+  Expected:   (2.0, 4.0)
+  Passed: True
+From detector centre towards the right
+  Calculated: (1.0,)
+  Expected:   (1.0,)
+  Passed: True
+Path above detector
+  Calculated: ()
+  Expected:   ()
+  Passed: True
+Towards target from x=-1
+  Calculated: (0.9500000000000006, 1.0499999999999994)
+  Expected:   (0.95, 1.05)
+  Passed: True
+From detector left surface travelling inward
+  Calculated: (2.0,)
+  Expected:   (2.0,)
+  Passed: True

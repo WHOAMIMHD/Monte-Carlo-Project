@@ -1,0 +1,101 @@
+Natural-cadmium material model
+Cross-section library: ENDF/B-VI
+Density: 8.69 g/cm^3
+Molar mass: 112.414 g/mol
+Material-property reference: https://periodic-table.rsc.org/element/48/cadmium
+Number density: 4.65532791e+22 atoms/cm^3
+Supported range: 9.9999998e-12 to 20 MeV
+Model total: elastic + radiative capture + inelastic
+Additional reaction channels omitted
+
+Energy: 2.53e-08 MeV
+  Model total: 115.00994 cm^-1
+  Mean free path: 0.0086949005 cm
+  Uncollided transmission through 1 mm: 1.0120027e-05
+  P(elastic): 0.293085%
+  P(radiative_capture): 99.706915%
+  P(inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 1e-07 MeV
+  Model total: 167.21754 cm^-1
+  Mean free path: 0.0059802341 cm
+  Uncollided transmission through 1 mm: 5.4680781e-08
+  P(elastic): 0.440428%
+  P(radiative_capture): 99.559572%
+  P(inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 1e-06 MeV
+  Model total: 0.98638088 cm^-1
+  Mean free path: 1.0138072 cm
+  Uncollided transmission through 1 mm: 0.90607057
+  P(elastic): 26.788632%
+  P(radiative_capture): 73.211368%
+  P(inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 1e-05 MeV
+  Model total: 0.23068314 cm^-1
+  Mean free path: 4.3349505 cm
+  Uncollided transmission through 1 mm: 0.97719573
+  P(elastic): 98.668334%
+  P(radiative_capture): 1.331666%
+  P(inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 0.1 MeV
+  Model total: 0.33502315 cm^-1
+  Mean free path: 2.9848684 cm
+  Uncollided transmission through 1 mm: 0.96705267
+  P(elastic): 97.915655%
+  P(radiative_capture): 2.084345%
+  P(inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 1 MeV
+  Model total: 0.30241862 cm^-1
+  Mean free path: 3.3066747 cm
+  Uncollided transmission through 1 mm: 0.97021085
+  P(elastic): 82.643654%
+  P(radiative_capture): 0.885135%
+  P(inelastic): 16.471211%
+  Probability check passed: True
+
+Energy: 2 MeV
+  Model total: 0.24906165 cm^-1
+  Mean free path: 4.0150701 cm
+  Uncollided transmission through 1 mm: 0.97540143
+  P(elastic): 67.364256%
+  P(radiative_capture): 0.486419%
+  P(inelastic): 32.149325%
+  Probability check passed: True
+
+Energy: 5 MeV
+  Model total: 0.18620385 cm^-1
+  Mean free path: 5.3704582 cm
+  Uncollided transmission through 1 mm: 0.9815519
+  P(elastic): 46.762351%
+  P(radiative_capture): 0.210010%
+  P(inelastic): 53.027638%
+  Probability check passed: True
+
+Energy: 10 MeV
+  Model total: 0.18948116 cm^-1
+  Mean free path: 5.2775696 cm
+  Uncollided transmission through 1 mm: 0.98123027
+  P(elastic): 57.726893%
+  P(radiative_capture): 0.088448%
+  P(inelastic): 42.184659%
+  Probability check passed: True
+
+Energy: 20 MeV
+  Model total: 0.1344738 cm^-1
+  Mean free path: 7.4363927 cm
+  Uncollided transmission through 1 mm: 0.98664263
+  P(elastic): 89.645503%
+  P(radiative_capture): 0.072700%
+  P(inelastic): 10.281797%
+  Probability check passed: True
+
+All checks passed: True

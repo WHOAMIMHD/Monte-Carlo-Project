@@ -1,0 +1,5 @@
+Cf-252 source energy sampling
+Number of samples: 50000
+Random seed: 42
+Sample mean: 2.097330 MeV
+Theoretical mean: 2.100000 MeV

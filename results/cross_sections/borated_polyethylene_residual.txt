@@ -1,0 +1,29 @@
+Borated polyethylene comparison
+Assumed elemental boron loading: 5% by mass
+Boron atomic fractions: B-10 = 19.9%, B-11 = 80.1%
+
+Mass fractions in the complete material:
+  H1: 13.662352%
+  C12: 81.337648%
+  B10: 0.921547%
+  B11: 4.078453%
+
+Shared range: 9.9999998e-12 to 20 MeV
+
+Energy_MeV | Remaining fraction of evaluated mixture total
+    2.53e-08 | 0.000088%
+       1e-06 | 0.000030%
+         0.1 | 0.000013%
+           1 | 0.000913%
+           2 | 0.026252%
+           5 | 0.112891%
+           8 | 3.202714%
+          10 | 5.417482%
+          15 | 2.888862%
+          20 | 6.542175%
+
+Minimum relative residual: -0.00016601%
+Energy there: 0.0200211562 MeV
+
+Maximum relative residual: 8.47783294%
+Energy there: 9.254 MeV

@@ -1,0 +1,29 @@
+Bare gold | implicit transport
+Source histories: 100000
+Seed: 54
+Workers: 6
+Source: isotropic; splitting factor 1
+Source histories with gold paths: 98
+Source histories using endpoint lookup: 1064
+Total transport loop steps: 28668078
+Absorbed weight: 54777.58506
+Escaped weight: 45222.41494
+Wall time: 12530.593 s
+
+implicit_capture_collision
+  Nonzero source histories: 21
+  Mean per source neutron: 2.25785937e-05
+  Standard error: 1.23779723e-05
+  Relative standard error: 54.822%
+  Figure of merit: 0.000265536
+
+gold_flight_probability
+  Nonzero source histories: 98
+  Mean per source neutron: 6.27581624e-06
+  Standard error: 2.59942344e-06
+  Relative standard error: 41.420%
+  Figure of merit: 0.000465173
+
+Paired difference (collision minus flight): 1.63027775e-05
+Paired standard error: 1.03681305e-05
+FOM = 1 / (RSE^2 * wall time in seconds).

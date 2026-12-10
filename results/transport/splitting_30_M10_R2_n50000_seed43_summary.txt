@@ -1,0 +1,62 @@
+Single-stage particle splitting
+Configuration: 30
+Source histories: 50000
+Seed: 43
+Splitting factor: 10
+Splitting cylinder radius: 2 cm
+H/C temperature: 293.6 K
+H/C thermal switching energy: 1 eV
+Source histories split: 256
+Source histories with a gold path: 100
+Source histories using endpoint lookup: 1
+Total transport loop steps: 1338314
+Total absorbed weight: 27998.5
+Total escaped weight: 22001.5
+Runtime: 1460.559 seconds
+
+gold_capture
+  Source histories: 50000
+  Nonzero histories: 45
+  Mean per source neutron: 1.00000000e-04
+  Estimated standard error: 1.54856319e-05
+  Relative standard error: 15.486%
+  Precision goal met: False
+
+  Figure of merit 1/(RSE^2 * seconds): 0.0285511
+
+gold_track_length
+  Source histories: 50000
+  Nonzero histories: 100
+  Mean per source neutron: 7.88415167e-05
+  Estimated standard error: 1.08057415e-05
+  Relative standard error: 13.706%
+  Precision goal met: True
+
+  Figure of merit 1/(RSE^2 * seconds): 0.0364487
+
+gold_flight_probability
+  Source histories: 50000
+  Nonzero histories: 100
+  Mean per source neutron: 8.42258250e-05
+  Estimated standard error: 1.05946587e-05
+  Relative standard error: 12.579%
+  Precision goal met: True
+
+  Figure of merit 1/(RSE^2 * seconds): 0.043271
+
+detector
+  Source histories: 50000
+  Nonzero histories: 20
+  Mean per source neutron: 4.00000000e-07
+  Estimated standard error: 8.94257230e-08
+  Relative standard error: 22.356%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit 1/(RSE^2 * seconds): 0.0136986
+
+Higher figure of merit indicates better measured precision per time.
+Few scoring histories make this comparison provisional.
+All descendants are grouped into their original source history.
+One split maximum; no Russian roulette.
+Existing physical and boundary-nudge approximations are retained.

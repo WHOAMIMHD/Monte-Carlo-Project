@@ -1,0 +1,22 @@
+{
+  "configuration": "30",
+  "configuration_index": 4,
+  "seed": 44,
+  "beta": 0.0,
+  "aim_radius": 15.0,
+  "split_factor": 10,
+  "split_radius": 2.0,
+  "maximum_events": 1000000,
+  "histories": 10000,
+  "workers": 6,
+  "chunk_size": 50,
+  "wall_seconds": 76.19673069997225,
+  "parent_cpu_seconds": 0.203125,
+  "worker_cpu_seconds": 398.0,
+  "measured_cpu_seconds": 398.203125,
+  "temperature_K": 293.6,
+  "thermal_switch_eV": 1.0,
+  "source_weight_mean": 1.0,
+  "source_weight_standard_error": 0.0,
+  "seed_scheme": "[seed, configuration_index, history_id]"
+}

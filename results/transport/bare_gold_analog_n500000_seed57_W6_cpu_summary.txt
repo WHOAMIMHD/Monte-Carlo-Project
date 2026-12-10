@@ -1,0 +1,38 @@
+Bare gold | analog transport
+Source histories: 500000
+Seed: 57
+Workers: 6
+Source: isotropic; splitting factor 1
+Source histories with gold paths: 319
+Source histories using endpoint lookup: 2
+Total transport loop steps: 7353771
+Absorbed weight: 273537
+Escaped weight: 226463
+Wall time: 2763.084 s
+Parent CPU time: 6.750 CPU-s
+Worker CPU time (initialization and chunks): 11162.641 CPU-s
+Total measured CPU time: 11169.391 CPU-s
+
+sampled_capture
+  Nonzero source histories: 4
+  Mean per source neutron: 8.00000000e-06
+  Standard error: 3.99998800e-06
+  Relative standard error: 50.000%
+  Figure of merit: 0.00144767
+  Wall efficiency: 2.26198e+07
+  CPU efficiency: 5.59568e+06
+
+gold_flight_probability
+  Nonzero source histories: 319
+  Mean per source neutron: 6.44769007e-06
+  Standard error: 2.07750632e-06
+  Relative standard error: 32.221%
+  Figure of merit: 0.00348602
+  Wall efficiency: 8.38535e+07
+  CPU efficiency: 2.07437e+07
+
+Paired difference (collision minus flight): 1.55230993e-06
+Paired standard error: 3.31612745e-06
+Efficiency = 1 / (SE^2 * measured seconds).
+Worker CPU timing excludes process startup, imports and result transfer.
+FOM = 1 / (RSE^2 * wall time in seconds).

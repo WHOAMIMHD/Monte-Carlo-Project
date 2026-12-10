@@ -1,0 +1,7 @@
+Source direction sampling
+Assumption: motion confined to the 2D plane
+Number of samples: 50000
+Random seed: 42
+Mean x component: 0.000247
+Mean y component: -0.004638
+Maximum unit-length error: 1.110e-16

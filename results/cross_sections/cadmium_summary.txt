@@ -1,0 +1,39 @@
+Natural-cadmium cross-section inspection
+Selected library: ENDF/B-VI
+
+Total
+  Number of rows: 13965
+  Energy range: 9.99999975e-06 to 20000000 eV
+  Repeated adjacent energies: 6
+Elastic
+  Number of rows: 3786
+  Energy range: 9.99999975e-06 to 20000000 eV
+  Repeated adjacent energies: 0
+Capture
+  Number of rows: 9893
+  Energy range: 9.99999975e-06 to 20000000 eV
+  Repeated adjacent energies: 0
+
+Shared range: 9.99999975e-12 to 20 MeV
+Negative residuals beyond numerical tolerance: 446
+Minimum residual: -8.44510714e-03 barns
+Energy there: 395.186035 eV
+Maximum residual: 2.12230000e+00 barns
+Energy there: 5500000 eV
+Minimum relative residual: -0.00789837%
+Energy there: 1122.9303 eV
+Maximum relative residual: 53.05748674%
+Energy there: 5500000 eV
+
+Selected energies:
+Energy_MeV | Total_b | Elastic_b | Capture_b | Remaining/total
+2.53e-08 | 2470.5015 | 7.240678 | 2463.2607 | 0.000002%
+1e-07 | 3591.9605 | 15.819993 | 3576.1404 | 0.000002%
+1e-06 | 21.188216 | 5.6760329 | 15.512182 | 0.000004%
+1e-05 | 4.9552495 | 4.8892627 | 0.065987368 | -0.000012%
+0.1 | 7.196553 | 7.0465521 | 0.150001 | -0.000002%
+1 | 6.496183 | 5.368683 | 0.0575 | 16.471211%
+2 | 5.350034 | 3.604011 | 0.026023582 | 32.149318%
+5 | 4.000001 | 1.870401 | 0.0084 | 53.029987%
+10 | 4.36 | 2.3496 | 0.0036 | 46.027523%
+20 | 4.55 | 2.5895 | 0.0021 | 43.041758%

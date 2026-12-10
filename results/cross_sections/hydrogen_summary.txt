@@ -1,0 +1,21 @@
+Hydrogen cross-section inspection
+
+Total
+  Number of rows: 477
+  Energy range: 9.9999998e-06 to 20000000 eV
+  Repeated adjacent energies: 0
+Elastic
+  Number of rows: 218
+  Energy range: 9.9999998e-06 to 20000000 eV
+  Repeated adjacent energies: 0
+Capture
+  Number of rows: 334
+  Energy range: 9.9999998e-06 to 20000000 eV
+  Repeated adjacent energies: 0
+
+Shared range: 9.9999998e-12 to 20 MeV
+Negative residuals beyond numerical tolerance: 0
+Largest absolute discrepancy: 1.15000000e-04 barns
+Energy at that discrepancy: 1.216691e-05 eV
+Largest relative discrepancy, including sign: 0.00020248%
+Energy at that discrepancy: 19539894 eV

@@ -1,0 +1,146 @@
+Borated-polyethylene material model
+Assumed elemental boron loading: 5% by mass
+Assumed natural-boron atomic fractions: B-10 = 19.9%, B-11 = 80.1%
+Density used: 1.04 g/cm^3
+Reference density: JCS JCPE5, 1.04 g/cm^3
+Density reference: https://johncaunt.com/products/jcpe5/
+Supported range: 9.9999998e-12 to 20 MeV
+Model total: sum of retained reaction cross sections
+Additional channels and bound-atom thermal effects omitted
+
+H1: mass fraction 13.662352%, number density 8.49033055e+22 atoms/cm^3
+C12: mass fraction 81.337648%, number density 4.24516528e+22 atoms/cm^3
+B10: mass fraction 0.921547%, number density 5.76421709e+20 atoms/cm^3
+B11: mass fraction 4.078453%, number density 2.32016979e+21 atoms/cm^3
+
+Composition check passed: True
+
+Energy: 2.53e-08 MeV
+  Model total: 5.0204348 cm^-1
+  Mean free path: 0.19918593 cm
+  P(H1_elastic): 50.850145%
+  P(H1_capture): 0.562456%
+  P(C12_elastic): 4.183478%
+  P(C12_capture): 0.003264%
+  P(C12_inelastic): 0.000000%
+  P(B10_elastic): 0.025187%
+  P(B10_capture): 0.004547%
+  P(B10_nalpha): 44.136759%
+  P(B11_elastic): 0.233910%
+  P(B11_capture): 0.000254%
+  P(B11_inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 1e-06 MeV
+  Model total: 2.328876 cm^-1
+  Mean free path: 0.42939168 cm
+  P(H1_elastic): 75.449224%
+  P(H1_capture): 0.193080%
+  P(C12_elastic): 8.671881%
+  P(C12_capture): 0.001120%
+  P(C12_inelastic): 0.000000%
+  P(B10_elastic): 0.051777%
+  P(B10_capture): 0.001560%
+  P(B10_nalpha): 15.148048%
+  P(B11_elastic): 0.483223%
+  P(B11_capture): 0.000087%
+  P(B11_inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 0.1 MeV
+  Model total: 1.2841767 cm^-1
+  Mean free path: 0.77870902 cm
+  P(H1_elastic): 84.330088%
+  P(H1_capture): 0.000694%
+  P(C12_elastic): 14.653337%
+  P(C12_capture): 0.000052%
+  P(C12_inelastic): 0.000000%
+  P(B10_elastic): 0.129444%
+  P(B10_capture): 0.000009%
+  P(B10_nalpha): 0.089050%
+  P(B11_elastic): 0.797326%
+  P(B11_capture): 0.000001%
+  P(B11_inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 1 MeV
+  Model total: 0.47684468 cm^-1
+  Mean free path: 2.0971189 cm
+  P(H1_elastic): 75.663462%
+  P(H1_capture): 0.000605%
+  P(C12_elastic): 23.244417%
+  P(C12_capture): 0.000335%
+  P(C12_inelastic): 0.000000%
+  P(B10_elastic): 0.278738%
+  P(B10_capture): 0.000007%
+  P(B10_nalpha): 0.026645%
+  P(B11_elastic): 0.785789%
+  P(B11_capture): 0.000001%
+  P(B11_inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 2 MeV
+  Model total: 0.32517954 cm^-1
+  Mean free path: 3.0752242 cm
+  P(H1_elastic): 75.937051%
+  P(H1_capture): 0.000966%
+  P(C12_elastic): 22.330473%
+  P(C12_capture): 0.000618%
+  P(C12_inelastic): 0.000000%
+  P(B10_elastic): 0.250613%
+  P(B10_capture): 0.000010%
+  P(B10_nalpha): 0.086766%
+  P(B11_elastic): 1.393502%
+  P(B11_capture): 0.000001%
+  P(B11_inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 5 MeV
+  Model total: 0.19442471 cm^-1
+  Mean free path: 5.1433792 cm
+  P(H1_elastic): 71.141800%
+  P(H1_capture): 0.001549%
+  P(C12_elastic): 25.515448%
+  P(C12_capture): 0.001372%
+  P(C12_inelastic): 0.993430%
+  P(B10_elastic): 0.292832%
+  P(B10_capture): 0.000014%
+  P(B10_nalpha): 0.049068%
+  P(B11_elastic): 1.740862%
+  P(B11_capture): 0.000004%
+  P(B11_inelastic): 0.263620%
+  Probability check passed: True
+
+Energy: 10 MeV
+  Model total: 0.12624634 cm^-1
+  Mean free path: 7.9210216 cm
+  P(H1_elastic): 63.006938%
+  P(H1_capture): 0.002085%
+  P(C12_elastic): 22.084242%
+  P(C12_capture): 0.002991%
+  P(C12_inelastic): 11.894878%
+  P(B10_elastic): 0.416587%
+  P(B10_capture): 0.000015%
+  P(B10_nalpha): 0.022972%
+  P(B11_elastic): 1.743753%
+  P(B11_capture): 0.000000%
+  P(B11_inelastic): 0.825539%
+  Probability check passed: True
+
+Energy: 20 MeV
+  Model total: 0.10177742 cm^-1
+  Mean free path: 9.8253621 cm
+  P(H1_elastic): 40.195452%
+  P(H1_capture): 0.002252%
+  P(C12_elastic): 40.905945%
+  P(C12_capture): 0.008801%
+  P(C12_inelastic): 16.338336%
+  P(B10_elastic): 0.530019%
+  P(B10_capture): 0.000000%
+  P(B10_nalpha): 0.016980%
+  P(B11_elastic): 1.892787%
+  P(B11_capture): 0.000000%
+  P(B11_inelastic): 0.109428%
+  Probability check passed: True
+
+All checks passed: True

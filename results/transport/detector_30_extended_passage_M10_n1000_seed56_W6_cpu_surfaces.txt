@@ -1,0 +1,7 @@
+Detector contributions grouped by first splitting surface
+Band contributions are expected counts per million original source neutrons.
+surface | original histories | scoring histories | thermal | middle | fast
+none  |      908 |      0 | 0 | 0 | 0
+front |       89 |      2 | 0 | 0 | 0.2
+upper |        3 |      0 | 0 | 0 | 0
+lower |        0 |      0 | 0 | 0 | 0

@@ -1,0 +1,33 @@
+Au-197 inelastic comparison
+Library: ENDF/B-VIII.1
+Threshold: 0.077796 MeV
+Threshold check passed: True
+Compared energy range: 9.9999998e-12 to 30 MeV
+Number of comparison energies: 31157
+Negative residuals beyond numerical tolerance: 3801
+Tolerance: 1e-8 barns + 1e-5 times cross-section scale
+
+Selected energies:
+Energy_MeV | Original_other_b | Inelastic_b | Remaining_b | Remaining/total
+       0.1 |          0.12197 |     0.12197 | 7.494005e-16 |  0.000000%
+       0.5 |         1.050832 |    1.050831 | 7.315705e-07 |  0.000012%
+         1 |         1.730526 |    1.730525 | 1.037341e-06 |  0.000018%
+         2 |         2.250572 |    2.250573 | -7.795949e-07 | -0.000012%
+         3 |         2.626326 |    2.626326 |           0 |  0.000000%
+         5 |         2.761452 |    2.761451 | 6.677551e-07 |  0.000010%
+        10 |         2.644257 |    1.619433 |    1.024824 |  20.494855%
+        20 |         2.480179 |    0.314732 |    2.165447 |  38.820259%
+        30 |         2.591813 |    0.183653 |     2.40816 |  50.051940%
+
+Negative residual diagnostics:
+Minimum residual: -6.41419179e-02 barns
+Energy at minimum residual: 292.975433 eV
+Total cross section there: 1.18625464e+03 barns
+Elastic cross section there: 8.60284601e+02 barns
+Capture cross section there: 3.26034180e+02 barns
+Inelastic cross section there: 0.00000000e+00 barns
+Minimum relative residual: -0.01665692%
+Energy at minimum relative residual: 1205.75598 eV
+Absolute residual there: -5.58577428e-03 barns
+
+Negative residuals require inspection before reaction sampling.

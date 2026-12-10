@@ -1,0 +1,27 @@
+Detector next-event comparison | 30
+Source histories: 50000; seed: 56; workers: 6
+Isotropic source, unit weight, no splitting
+Wall time: 672.010 s
+Parent CPU: 0.344 CPU-s
+Worker initialization and chunks: 1659.109 CPU-s
+Total measured CPU: 1659.453 CPU-s
+Ordinary first-entry tally
+  Nonzero histories: 24
+  Mean per source neutron: 4.800000000e-07
+  Standard error: 9.795705136e-08
+  Relative standard error: 20.408%
+  15% RSE goal met: False
+  CPU efficiency using paired-run cost: 6.2800573e+10
+Sampled-direction next-event tally
+  Nonzero histories: 3998
+  Mean per source neutron: 1.132667631e-06
+  Standard error: 4.334754281e-07
+  Relative standard error: 38.270%
+  15% RSE goal met: False
+  CPU efficiency using paired-run cost: 3.2070523e+09
+Paired difference (next-event minus ordinary): 6.526676306e-07
+SE of paired difference: 4.336276832e-07
+Band contributions per million original source neutrons:
+  thermal: ordinary=0, next-event=0.000109141, next-event scoring histories=1320
+  middle: ordinary=0, next-event=0.620971, next-event scoring histories=633
+  fast: ordinary=0.48, next-event=0.511588, next-event scoring histories=2308

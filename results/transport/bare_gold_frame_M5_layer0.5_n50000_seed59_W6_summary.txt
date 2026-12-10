@@ -1,0 +1,29 @@
+Bare gold, isotropic analog transport | bare_gold_frame_M5_layer0.5_n50000_seed59_W6
+Completed source histories: 50000
+Histories split: 12663
+Histories with gold paths: 72
+Histories using endpoint lookup: 0
+Total transport loop steps: 1636985
+Absorbed weight: 27296.80000000
+Escaped weight: 22703.20000000
+Wall time: 515.839 s
+Parent CPU: 0.406 CPU-s
+Worker initialization and chunks: 2562.781 CPU-s
+Total measured CPU: 2563.188 CPU-s
+Worker CPU excludes startup, imports and result transfer.
+Sampled gold capture
+  Nonzero source histories: 5
+  Mean per source neutron: 2.000000000e-05
+  Estimated standard error: 8.943914125e-06
+  Relative standard error: 44.720%
+  15% RSE goal met: False
+  Wall efficiency: 2.4234306e+07
+  CPU efficiency: 4.8771306e+06
+Gold flight probability
+  Nonzero source histories: 72
+  Mean per source neutron: 1.277909100e-05
+  Estimated standard error: 5.048487779e-06
+  Relative standard error: 39.506%
+  15% RSE goal met: False
+  Wall efficiency: 7.6061207e+07
+  CPU efficiency: 1.5307244e+07

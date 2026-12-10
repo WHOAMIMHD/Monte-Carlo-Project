@@ -1,0 +1,91 @@
+Ordinary polyethylene material model
+Isotope approximation: H-1 and C-12
+Density: 0.94 g/cm^3
+Density is a provisional modelling choice
+H-1 number density: 8.07784486e+22 atoms/cm^3
+C-12 number density: 4.03892243e+22 atoms/cm^3
+Hydrogen/carbon atomic ratio: 2.00000000
+Supported range: 9.9999998e-12 to 20 MeV
+Additional reaction channels and bound-atom thermal effects omitted
+
+Energy: 2.53e-08 MeV
+  Model total: 2.6557177 cm^-1
+  Mean free path: 0.37654605 cm
+  P(H1_elastic): 91.458176%
+  P(H1_capture): 1.011623%
+  P(C12_elastic): 7.524330%
+  P(C12_capture): 0.005870%
+  P(C12_inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 1e-06 MeV
+  Model total: 1.8682014 cm^-1
+  Mean free path: 0.5352742 cm
+  P(H1_elastic): 89.484612%
+  P(H1_capture): 0.228997%
+  P(C12_elastic): 10.285062%
+  P(C12_capture): 0.001329%
+  P(C12_inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 0.1 MeV
+  Model total: 1.2093763 cm^-1
+  Mean free path: 0.82687249 cm
+  P(H1_elastic): 85.195529%
+  P(H1_capture): 0.000701%
+  P(C12_elastic): 14.803717%
+  P(C12_capture): 0.000053%
+  P(C12_inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 1 MeV
+  Model total: 0.44872769 cm^-1
+  Mean free path: 2.2285231 cm
+  P(H1_elastic): 76.498196%
+  P(H1_capture): 0.000612%
+  P(C12_elastic): 23.500853%
+  P(C12_capture): 0.000339%
+  P(C12_inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 2 MeV
+  Model total: 0.30402629 cm^-1
+  Mean free path: 3.2891893 cm
+  P(H1_elastic): 77.274591%
+  P(H1_capture): 0.000983%
+  P(C12_elastic): 22.723797%
+  P(C12_capture): 0.000629%
+  P(C12_inelastic): 0.000000%
+  Probability check passed: True
+
+Energy: 5 MeV
+  Model total: 0.18063862 cm^-1
+  Mean free path: 5.5359146 cm
+  P(H1_elastic): 72.851181%
+  P(H1_capture): 0.001586%
+  P(C12_elastic): 26.128528%
+  P(C12_capture): 0.001405%
+  P(C12_inelastic): 1.017300%
+  Probability check passed: True
+
+Energy: 10 MeV
+  Model total: 0.11649888 cm^-1
+  Mean free path: 8.5837736 cm
+  P(H1_elastic): 64.961544%
+  P(H1_capture): 0.002149%
+  P(C12_elastic): 22.769341%
+  P(C12_capture): 0.003084%
+  P(C12_inelastic): 12.263881%
+  Probability check passed: True
+
+Energy: 20 MeV
+  Model total: 0.094364293 cm^-1
+  Mean free path: 10.597229 cm
+  P(H1_elastic): 41.246924%
+  P(H1_capture): 0.002311%
+  P(C12_elastic): 41.976003%
+  P(C12_capture): 0.009031%
+  P(C12_inelastic): 16.765730%
+  Probability check passed: True
+
+All checks passed: True

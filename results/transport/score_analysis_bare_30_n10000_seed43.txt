@@ -1,0 +1,56 @@
+Transport score analysis
+All source histories are included, including zero scores.
+Input batch seed: 43
+Histories per configuration: 10000
+Relative standard-error goal: 15%
+Uncertainties describe sampling error, not modelling error.
+
+Configuration: bare
+Input: low_energy_bare_n10000_seed43_histories.csv
+
+gold_capture
+  Source histories: 10000
+  Nonzero-score histories: 0
+  Mean score per source neutron: 0.00000000e+00
+  No nonzero scores observed.
+  Relative uncertainty: undetermined
+  The true mean is not established to be zero.
+  Precision goal met: False
+  Required history count cannot be estimated from these zero scores.
+
+detector_expected_count
+  Source histories: 10000
+  Nonzero-score histories: 8
+  Mean score per source neutron: 8.00000000e-07
+  Estimated standard error: 2.82743690e-07
+  Relative standard error: 35.343%
+  Precision goal met: False
+  Rough projected TOTAL histories for goal: 55,517
+  Few scoring histories: uncertainty and run-size estimates are provisional.
+
+Configuration: 30
+Input: low_energy_30_n10000_seed43_histories.csv
+
+gold_capture
+  Source histories: 10000
+  Nonzero-score histories: 1
+  Mean score per source neutron: 1.00000000e-04
+  Estimated standard error: 1.00000000e-04
+  Relative standard error: 100.000%
+  Precision goal met: False
+  Rough projected TOTAL histories for goal: 444,445
+  Few scoring histories: uncertainty and run-size estimates are provisional.
+
+detector_expected_count
+  Source histories: 10000
+  Nonzero-score histories: 2
+  Mean score per source neutron: 2.00000000e-07
+  Estimated standard error: 1.41414284e-07
+  Relative standard error: 70.707%
+  Precision goal met: False
+  Rough projected TOTAL histories for goal: 222,200
+  Few scoring histories: uncertainty and run-size estimates are provisional.
+
+Projected history counts assume the same model and
+approximately unchanged variance, with error scaling as 1/sqrt(N).
+They are planning estimates, not guaranteed stopping counts.

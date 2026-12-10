@@ -1,0 +1,37 @@
+Elastic-scattering energy checks
+Assumptions: stationary nucleus, isotropic centre-of-mass scattering
+Incoming energy: 2.0 MeV
+Samples per example: 100000
+Random seed: 42
+
+Hydrogen
+  Approximate mass ratio: 1.0
+  Alpha: 0.00000000
+  Allowed range: 0.00000000 to 2.00000000 MeV
+  Sample mean: 1.00124987 MeV
+  Theoretical mean: 1.00000000 MeV
+  Standard error of mean: 1.82476635e-03 MeV
+  Mean difference / standard error: 0.6849
+  Energy bounds passed: True
+
+Carbon
+  Approximate mass ratio: 12.0
+  Alpha: 0.71597633
+  Allowed range: 1.43195266 to 2.00000000 MeV
+  Sample mean: 1.71559849 MeV
+  Theoretical mean: 1.71597633 MeV
+  Standard error of mean: 5.18793585e-04 MeV
+  Mean difference / standard error: -0.7283
+  Energy bounds passed: True
+
+Iron
+  Approximate mass ratio: 56.0
+  Alpha: 0.93105571
+  Allowed range: 1.86211142 to 2.00000000 MeV
+  Sample mean: 1.93113462 MeV
+  Theoretical mean: 1.93105571 MeV
+  Standard error of mean: 1.25779770e-04 MeV
+  Mean difference / standard error: 0.6274
+  Energy bounds passed: True
+
+All energy-bound checks passed: True

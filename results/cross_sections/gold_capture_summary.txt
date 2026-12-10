@@ -1,0 +1,10 @@
+Au-197 capture table inspection
+Input file: D:\m2\MonteCarloPro\E4R19604_e4\Au197_capture_pointwise.txt
+Number of data points: 20330
+Minimum energy: 9.99999975e-06 eV
+Maximum energy: 3.00000000e+07 eV
+Minimum cross section: 9.00000000e-06 barns
+Maximum cross section: 2.73100137e+04 barns
+Repeated adjacent energies: 2
+Points between 0.1 and 100 eV: 1117
+Zero cross-section values: 0

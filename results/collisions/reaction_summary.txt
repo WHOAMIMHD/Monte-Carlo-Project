@@ -1,0 +1,17 @@
+Reaction sampling check
+Number of collisions: 100000
+Random seed: 42
+Illustrative total cross section: 0.200000 cm^-1
+
+scattering
+  Count: 75035
+  Observed fraction: 0.750350
+  Expected probability: 0.750000
+  Theoretical standard error: 0.001369
+
+radiative_capture
+  Count: 24965
+  Observed fraction: 0.249650
+  Expected probability: 0.250000
+  Theoretical standard error: 0.001369
+

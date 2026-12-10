@@ -1,0 +1,9 @@
+Microscopic-to-macroscopic conversion check
+Artificial example material
+Density: 1 g/cm^3
+Molar mass: 10 g/mol
+Microscopic cross section: 2 barns
+Number density: 6.02214076e+22 atoms/cm^3
+Calculated macroscopic cross section: 0.1204428152 cm^-1
+Expected macroscopic cross section: 0.1204428152 cm^-1
+Passed: True

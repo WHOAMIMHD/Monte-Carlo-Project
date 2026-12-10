@@ -1,0 +1,89 @@
+Parallel importance-sampling comparison
+Configuration: 30
+Source histories: 10000
+Seed: 44
+Worker processes: 6
+Targeted mixture fraction beta: 0
+Aim-cylinder radius: 15 cm
+Splitting factor: 10
+Splitting radius: 2 cm
+H/C temperature: 293.6 K
+H/C thermal switching energy: 1 eV
+
+Original directional hit probability: 0.10817345
+Sampled directional hit probability: 0.10817345
+Observed fraction in aim interval: 0.1047
+Direction intersection ignores intervening collisions.
+
+Mean initial weight: 1
+SE of mean initial weight: 0
+Expected mean initial weight: 1
+Total absorbed weight: 5595.8
+Total escaped weight: 4404.2
+Their sum equals sampled source weight, not necessarily N.
+
+Source histories split: 49
+Source histories with gold paths: 10
+Source histories using endpoint lookup: 0
+Total transport loop steps: 271842
+Wall time, including worker startup and output: 76.197 s
+Parent batch CPU time: 0.203 CPU-s
+Worker CPU time (initialization and chunks): 398.000 CPU-s
+Total measured CPU time: 398.203 CPU-s
+Worker timing excludes startup, imports and result transfer.
+CPU efficiency = 1 / (SE^2 * measured CPU seconds).
+
+gold_capture
+  Source histories: 10000
+  Nonzero histories: 1
+  Mean per source neutron: 2.00000000e-05
+  Estimated standard error: 2.00000000e-05
+  Relative standard error: 100.000%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit: 0.013123923
+  CPU efficiency: 6278202.9
+
+gold_track_length
+  Source histories: 10000
+  Nonzero histories: 10
+  Mean per source neutron: 3.34688380e-05
+  Estimated standard error: 1.41992335e-05
+  Relative standard error: 42.425%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit: 0.072914706
+  CPU efficiency: 12455625
+
+gold_flight_probability
+  Source histories: 10000
+  Nonzero histories: 10
+  Mean per source neutron: 2.89250896e-05
+  Estimated standard error: 1.20808160e-05
+  Relative standard error: 41.766%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit: 0.075235108
+  CPU efficiency: 17206906
+
+detector
+  Source histories: 10000
+  Nonzero histories: 10
+  Mean per source neutron: 1.00000000e-06
+  Estimated standard error: 3.16085417e-07
+  Relative standard error: 31.609%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit: 0.13135746
+  CPU efficiency: 2.5135436e+10
+
+Each score includes the source importance weight.
+All descendants are grouped by original source history.
+Means are divided by N, not by the sum of weights.
+Compare FOM using the same worker count and similar machine load.
+Small numbers of contributing histories give unstable error estimates.
+Physical approximations and boundary nudges are inherited from transport.

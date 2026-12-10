@@ -1,0 +1,7 @@
+History-score statistics check
+Source histories: 1000
+Nonzero histories: 10
+Mean score: 0.001
+Standard error: 0.00031480009
+Relative standard error: 31.4800%
+All checks passed: True

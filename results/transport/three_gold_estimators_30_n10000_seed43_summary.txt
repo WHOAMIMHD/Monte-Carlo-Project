@@ -1,0 +1,71 @@
+Three gold estimator comparison
+Configuration: 30
+Completed histories: 10000
+Seed: 43
+H/C thermal temperature: 293.6 K
+H/C switching energy: 1 eV
+Particle statistical weight: 1
+Histories with positive gold path: 4
+Histories using endpoint extrapolation: 0
+Escaped: 4395
+Absorbed: 5605
+
+binary
+  Source histories: 10000
+  Nonzero histories: 1
+  Mean per source neutron: 1.00000000e-04
+  Estimated standard error: 1.00000000e-04
+  Relative standard error: 100.000%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+track_length
+  Source histories: 10000
+  Nonzero histories: 4
+  Mean per source neutron: 1.43650030e-04
+  Estimated standard error: 1.05765870e-04
+  Relative standard error: 73.627%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+flight_probability
+  Source histories: 10000
+  Nonzero histories: 4
+  Mean per source neutron: 1.18450191e-04
+  Estimated standard error: 8.05324241e-05
+  Relative standard error: 67.988%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+detector
+  Source histories: 10000
+  Nonzero histories: 2
+  Mean per source neutron: 2.00000000e-07
+  Estimated standard error: 1.41414284e-07
+  Relative standard error: 70.707%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+Paired estimator differences:
+  track_length minus binary
+    Mean difference: 4.36500304e-05
+    Estimated SE of difference: 1.13842246e-04
+  flight_probability minus binary
+    Mean difference: 1.84501905e-05
+    Estimated SE of difference: 7.70761281e-05
+  flight_probability minus track_length
+    Mean difference: -2.51998399e-05
+    Estimated SE of difference: 3.84264906e-05
+
+Observed variance ratios:
+  binary / track_length: 0.893941 (above 1 favours track_length)
+  binary / flight_probability: 1.54191 (above 1 favours flight_probability)
+  track_length / flight_probability: 1.72484 (above 1 favours flight_probability)
+
+Few scoring histories make variance comparisons unstable.
+All three gold scores estimate the same expected capture count
+under the current transport model.
+The probability score may exceed 1 when summed over many flights;
+it is not a single-history capture probability.
+Boundary nudges remain omitted from physical flight scoring.
+Sampling errors exclude modelling errors.

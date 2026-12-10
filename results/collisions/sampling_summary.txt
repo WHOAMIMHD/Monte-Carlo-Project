@@ -1,0 +1,10 @@
+Collision-distance sampling check
+Number of samples: 100000
+Random seed: 42
+Illustrative total cross section: 0.2 cm^-1
+Sample mean distance: 5.007002 cm
+Theoretical mean distance: 5.000000 cm
+Standard error of sample mean: 0.015816 cm
+Sample probability of exceeding 5.0 cm: 0.368760
+Theoretical probability: 0.367879
+Vacuum collision distance: inf

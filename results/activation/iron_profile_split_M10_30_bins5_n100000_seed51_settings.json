@@ -1,0 +1,31 @@
+{
+  "configuration": "30",
+  "configuration_index": 4,
+  "seed": 51,
+  "edges": [
+    45.0,
+    47.0,
+    49.0,
+    51.0,
+    53.0,
+    55.0
+  ],
+  "maximum_events": 100000,
+  "split_factor": 10,
+  "source_histories": 100000,
+  "workers": 6,
+  "chunk_size": 50,
+  "relative_standard_error_goal": 0.15,
+  "products": [
+    "Fe55",
+    "Fe59",
+    "Mn56"
+  ],
+  "estimator": "weighted sampled track length",
+  "source_sampling": "isotropic",
+  "initial_particle_weight": 1.0,
+  "temperature_K": 293.6,
+  "thermal_switching_energy_eV": 1.0,
+  "wall_time_seconds": 750.8285782000166,
+  "uncertainty_unit": "original source history"
+}

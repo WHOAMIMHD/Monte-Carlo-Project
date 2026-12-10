@@ -1,0 +1,70 @@
+Single-stage particle splitting
+Configuration: 12
+Source histories: 50000
+Seed: 43
+Splitting factor: 1
+Splitting cylinder radius: 2 cm
+H/C temperature: 293.6 K
+H/C thermal switching energy: 1 eV
+Source histories split: 0
+Source histories with a gold path: 39
+Source histories using endpoint lookup: 0
+Total transport loop steps: 820249
+Total absorbed weight: 27581
+Total escaped weight: 22419
+Runtime: 2737.845 seconds
+
+gold_capture
+  Source histories: 50000
+  Nonzero histories: 9
+  Mean per source neutron: 1.80000000e-04
+  Estimated standard error: 5.99951997e-05
+  Relative standard error: 33.331%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  CPU efficiency: 2.323535e+05
+  Figure of merit 1/(RSE^2 * seconds): 0.00328778
+
+gold_track_length
+  Source histories: 50000
+  Nonzero histories: 39
+  Mean per source neutron: 1.86315591e-04
+  Estimated standard error: 4.09650959e-05
+  Relative standard error: 21.987%
+  Precision goal met: False
+
+  CPU efficiency: 4.983728e+05
+  Figure of merit 1/(RSE^2 * seconds): 0.00755547
+
+gold_flight_probability
+  Source histories: 50000
+  Nonzero histories: 39
+  Mean per source neutron: 1.98242407e-04
+  Estimated standard error: 4.02945923e-05
+  Relative standard error: 20.326%
+  Precision goal met: False
+
+  CPU efficiency: 5.150967e+05
+  Figure of merit 1/(RSE^2 * seconds): 0.00884078
+
+detector
+  Source histories: 50000
+  Nonzero histories: 13
+  Mean per source neutron: 2.60000000e-07
+  Estimated standard error: 7.21023715e-08
+  Relative standard error: 27.732%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  CPU efficiency: 1.608730e+11
+  Figure of merit 1/(RSE^2 * seconds): 0.0047494
+
+Higher figure of merit indicates better measured precision per time.
+Few scoring histories make this comparison provisional.
+All descendants are grouped into their original source history.
+One split maximum; no Russian roulette.
+Existing physical and boundary-nudge approximations are retained.
+Measured batch CPU time: 1195.688 CPU-s
+CPU efficiency = 1 / (SE^2 * CPU seconds).
+Batch CPU timing excludes setup before the history loop.

@@ -1,0 +1,11 @@
+Au-197 cross-section comparison
+Library: ENDF/B-VIII.1
+Shared energy range: 9.9999998e-06 to 30000000 eV
+Number of comparison energies: 31157
+Significantly negative residuals: 3801
+Minimum residual: -6.41419179e-02 barns
+Energy at minimum residual: 292.97543 eV
+Comparison tolerance: 1e-8 barns + 1e-5 times cross-section scale
+Largest residual fraction: 53.869041%
+Energy at largest residual fraction: 30000000 eV
+Investigate the negative residuals before using these tables together for reaction sampling.

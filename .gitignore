@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+/E4R19604_e4.zip
+/E4R19604_e4/
+/results/**/*_histories.csv

@@ -1,0 +1,34 @@
+Boundary tracking checks
+
+Planar path through the hatch
+Passed: True
+  s=19.900000 cm, position=(39.900000, 0.000000, 0.000000) cm: vacuum -> cadmium
+  s=20.000000 cm, position=(40.000000, 0.000000, 0.000000) cm: cadmium -> borated_polyethylene
+  s=25.000000 cm, position=(45.000000, 0.000000, 0.000000) cm: borated_polyethylene -> iron
+  s=35.000000 cm, position=(55.000000, 0.000000, 0.000000) cm: iron -> vacuum
+  s=39.000000 cm, position=(59.000000, 0.000000, 0.000000) cm: vacuum -> detector
+  s=41.000000 cm, position=(61.000000, 0.000000, 0.000000) cm: detector -> vacuum
+  s=42.000000 cm, position=(62.000000, 0.000000, 0.000000) cm: vacuum -> outside
+
+3D path through the hatch
+Passed: True
+  s=33.166667 cm, position=(39.900000, 0.000000, 26.533333) cm: vacuum -> cadmium
+  s=33.333333 cm, position=(40.000000, 0.000000, 26.666667) cm: cadmium -> borated_polyethylene
+  s=41.666667 cm, position=(45.000000, 0.000000, 33.333333) cm: borated_polyethylene -> iron
+  s=58.333333 cm, position=(55.000000, 0.000000, 46.666667) cm: iron -> vacuum
+  s=65.000000 cm, position=(59.000000, 0.000000, 52.000000) cm: vacuum -> detector
+  s=68.333333 cm, position=(61.000000, 0.000000, 54.666667) cm: detector -> vacuum
+  s=70.000000 cm, position=(62.000000, 0.000000, 56.000000) cm: vacuum -> outside
+
+Same 3D path starting at a different height
+Passed: True
+  s=33.166667 cm, position=(39.900000, 0.000000, 126.533333) cm: vacuum -> cadmium
+  s=33.333333 cm, position=(40.000000, 0.000000, 126.666667) cm: cadmium -> borated_polyethylene
+  s=41.666667 cm, position=(45.000000, 0.000000, 133.333333) cm: borated_polyethylene -> iron
+  s=58.333333 cm, position=(55.000000, 0.000000, 146.666667) cm: iron -> vacuum
+  s=65.000000 cm, position=(59.000000, 0.000000, 152.000000) cm: vacuum -> detector
+  s=68.333333 cm, position=(61.000000, 0.000000, 154.666667) cm: detector -> vacuum
+  s=70.000000 cm, position=(62.000000, 0.000000, 156.000000) cm: vacuum -> outside
+
+Axial path has no boundary crossing: True
+All checks passed: True

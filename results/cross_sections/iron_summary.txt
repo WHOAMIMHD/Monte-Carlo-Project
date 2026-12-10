@@ -1,0 +1,45 @@
+Natural-iron cross-section inspection
+Selected library: JENDL-3.2
+
+Total
+  Number of rows: 38868
+  Energy range: 9.99999975e-06 to 20000000 eV
+  Repeated adjacent energies: 37
+Elastic
+  Number of rows: 14023
+  Energy range: 9.99999975e-06 to 20000000 eV
+  Repeated adjacent energies: 0
+Capture
+  Number of rows: 24662
+  Energy range: 9.99999975e-06 to 20000000 eV
+  Repeated adjacent energies: 0
+Inelastic
+  Number of rows: 1127
+  Energy range: 14655.0996 to 20000000 eV
+  Repeated adjacent energies: 1
+
+Inelastic threshold: 0.0146550996 MeV
+Threshold check passed: True
+Shared range: 9.99999975e-12 to 20 MeV
+Negative residuals beyond numerical tolerance: 2397
+Minimum residual: -7.20059617e-03 barns
+Energy there: 181000.188 eV
+Maximum residual: 1.14103000e+00 barns
+Energy there: 20000000 eV
+Minimum relative residual: -0.07252447%
+Energy there: 181051.125 eV
+Maximum relative residual: 51.16703513%
+Energy there: 20000000 eV
+
+Selected energies:
+Energy_MeV | Total_b | Elastic_b | Capture_b | Inelastic_b | Remaining/total
+2.53e-08 | 14.020604 | 11.470775 | 2.549829 | 0 | 0.000000%
+1e-06 | 11.779384 | 11.373416 | 0.40596912 | 0 | -0.000009%
+0.01 | 6.9063766 | 6.9031642 | 0.0032122362 | 0 | 0.000002%
+0.1 | 3.1748181 | 3.1672596 | 0.0006430196 | 0.0069152797 | 0.000005%
+0.5 | 2.713156 | 2.6894967 | 0.00529 | 0.018369 | 0.000010%
+1 | 4.748867 | 3.6620374 | 0.003067 | 1.083762 | 0.000012%
+2 | 2.551792 | 1.8427684 | 0.002756 | 0.705048 | 0.047795%
+5 | 3.463164 | 2.0770958 | 0.0014359537 | 1.359358 | 0.729803%
+10 | 3.063278 | 1.58749 | 0.00056593987 | 1.341034 | 4.380538%
+20 | 2.23001 | 0.794012 | 5e-06 | 0.294963 | 51.167035%

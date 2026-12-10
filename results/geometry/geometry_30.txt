@@ -1,0 +1,17 @@
+Geometry dimensions in cm
+Moderator configuration: 30
+Moderator outer radius: 15.0
+Moderator inner radius when present: 1.25
+Target material: Au-197
+Target centre: (0, 0)
+Target diameter: 0.1 cm (confirmed 1 mm)
+Source position: (0.0, 45.0)
+Detector centre: (60.0, 0.0)
+Detector radius: 1.0
+Hatch polyethylene: x = 40.0 to 45.0
+Iron: x = 45.0 to 55.0
+Hatch vertical extent: y = -20.0 to 20.0
+Cadmium thickness: 0.1
+Cadmium placement convention: inside nominal vacuum boundaries
+Right escape boundary: x = 62.0
+Right escape boundary chosen beyond the detector in vacuum

@@ -1,0 +1,50 @@
+Stratified bare-gold source sampling
+Seed: 53
+Workers: 6
+A histories: 10000
+B histories: 100000
+A aim-cylinder radius: 0.05 cm
+Original isotropic probability of A: 0.0003536777241
+Original isotropic probability of B: 0.9996463223
+Splitting factor: 1
+One split maximum; descendants grouped by original history
+A histories with gold paths: 10000
+B histories with gold paths: 37
+A histories split: 0
+B histories split: 0
+A endpoint histories: 0
+B endpoint histories: 1
+Total transport loop steps: 1747869
+Wall time: 1047.809 s
+
+gold_capture
+  Weighted A contribution: 1.76838862e-07
+  Weighted B contribution: 0.00000000e+00
+  Combined mean per isotropic source: 1.76838862e-07
+  Estimated standard error: 7.90689232e-08
+  Relative standard error: 44.712%
+  A nonzero histories: 5
+  B nonzero histories: 0
+
+gold_track_length
+  Weighted A contribution: 2.07418383e-07
+  Weighted B contribution: 9.59390971e-06
+  Combined mean per isotropic source: 9.80132809e-06
+  Estimated standard error: 4.35805714e-06
+  Relative standard error: 44.464%
+  A nonzero histories: 10000
+  B nonzero histories: 37
+
+gold_flight_probability
+  Weighted A contribution: 2.03281231e-07
+  Weighted B contribution: 7.33657403e-06
+  Combined mean per isotropic source: 7.53985526e-06
+  Estimated standard error: 2.92976947e-06
+  Relative standard error: 38.857%
+  A nonzero histories: 10000
+  B nonzero histories: 37
+
+Uncertainty uses independent original histories within each group.
+A zero B contribution does not establish that its true contribution is zero.
+Direction groups concern initial rays; later scattering can reach gold.
+The existing transport physics and boundary approximations apply.

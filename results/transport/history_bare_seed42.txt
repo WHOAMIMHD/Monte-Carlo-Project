@@ -1,0 +1,49 @@
+Configuration: bare
+Seed: 42
+Termination: absorption
+Target capture score: 0.0
+Detector expected-count score: 0.0
+Lower-endpoint lookup evaluations: 0
+Logged events: 41
+
+emission: (0.00000, 45.00000, 0.00000) cm; E=2.13881 MeV; vacuum 
+boundary_crossing: (-29.14644, -39.90000, 92.38166) cm; E=2.13881 MeV; cadmium 
+boundary_crossing: (-29.18077, -40.00000, 92.49048) cm; E=2.13881 MeV; borated_polyethylene 
+collision: (-31.84343, -47.75601, 100.92997) cm; E=2.13881 MeV; borated_polyethylene C12_elastic
+after_scattering: (-31.84343, -47.75601, 100.92997) cm; E=1.80228 MeV; borated_polyethylene C12_elastic
+collision: (-30.88997, -46.82575, 102.02614) cm; E=1.80228 MeV; borated_polyethylene H1_elastic
+after_scattering: (-30.88997, -46.82575, 102.02614) cm; E=1.03041 MeV; borated_polyethylene H1_elastic
+collision: (-30.32955, -46.51000, 105.64758) cm; E=1.03041 MeV; borated_polyethylene H1_elastic
+after_scattering: (-30.32955, -46.51000, 105.64758) cm; E=0.164057 MeV; borated_polyethylene H1_elastic
+collision: (-30.37799, -46.52490, 105.68097) cm; E=0.164057 MeV; borated_polyethylene C12_elastic
+after_scattering: (-30.37799, -46.52490, 105.68097) cm; E=0.148736 MeV; borated_polyethylene C12_elastic
+collision: (-30.38458, -46.89557, 105.79744) cm; E=0.148736 MeV; borated_polyethylene C12_elastic
+after_scattering: (-30.38458, -46.89557, 105.79744) cm; E=0.144804 MeV; borated_polyethylene C12_elastic
+collision: (-30.36531, -47.01804, 105.94193) cm; E=0.144804 MeV; borated_polyethylene H1_elastic
+after_scattering: (-30.36531, -47.01804, 105.94193) cm; E=0.00824683 MeV; borated_polyethylene H1_elastic
+collision: (-29.93575, -47.41271, 105.74383) cm; E=0.00824683 MeV; borated_polyethylene H1_elastic
+after_scattering: (-29.93575, -47.41271, 105.74383) cm; E=0.00158371 MeV; borated_polyethylene H1_elastic
+collision: (-29.79034, -47.50123, 105.91066) cm; E=0.00158371 MeV; borated_polyethylene H1_elastic
+after_scattering: (-29.79034, -47.50123, 105.91066) cm; E=0.000538986 MeV; borated_polyethylene H1_elastic
+collision: (-29.46638, -47.44483, 105.93295) cm; E=0.000538986 MeV; borated_polyethylene H1_elastic
+after_scattering: (-29.46638, -47.44483, 105.93295) cm; E=6.23962e-05 MeV; borated_polyethylene H1_elastic
+collision: (-29.31518, -46.74261, 106.46951) cm; E=6.23962e-05 MeV; borated_polyethylene H1_elastic
+after_scattering: (-29.31518, -46.74261, 106.46951) cm; E=6.91087e-06 MeV; borated_polyethylene H1_elastic
+collision: (-28.57887, -46.76920, 106.73174) cm; E=6.91087e-06 MeV; borated_polyethylene H1_elastic
+after_scattering: (-28.57887, -46.76920, 106.73174) cm; E=1.84898e-06 MeV; borated_polyethylene H1_elastic
+collision: (-28.54167, -46.82544, 106.72599) cm; E=1.84898e-06 MeV; borated_polyethylene H1_elastic
+after_scattering: (-28.54167, -46.82544, 106.72599) cm; E=1.14981e-06 MeV; borated_polyethylene H1_elastic
+collision: (-28.36438, -47.12567, 106.40380) cm; E=1.14981e-06 MeV; borated_polyethylene H1_elastic
+after_scattering: (-28.36438, -47.12567, 106.40380) cm; E=1.07258e-07 MeV; borated_polyethylene H1_elastic
+collision: (-28.54523, -47.30419, 106.35412) cm; E=1.07258e-07 MeV; borated_polyethylene H1_elastic
+after_scattering: (-28.54523, -47.30419, 106.35412) cm; E=9.37866e-08 MeV; borated_polyethylene H1_elastic
+collision: (-28.64791, -47.43061, 106.25631) cm; E=9.37866e-08 MeV; borated_polyethylene H1_elastic
+after_scattering: (-28.64791, -47.43061, 106.25631) cm; E=6.81586e-08 MeV; borated_polyethylene H1_elastic
+collision: (-28.79109, -47.59952, 106.25828) cm; E=6.81586e-08 MeV; borated_polyethylene H1_elastic
+after_scattering: (-28.79109, -47.59952, 106.25828) cm; E=9.46684e-09 MeV; borated_polyethylene H1_elastic
+collision: (-28.76478, -47.65969, 106.21891) cm; E=9.46684e-09 MeV; borated_polyethylene H1_elastic
+after_scattering: (-28.76478, -47.65969, 106.21891) cm; E=9.05804e-09 MeV; borated_polyethylene H1_elastic
+collision: (-28.74806, -47.68764, 106.20649) cm; E=9.05804e-09 MeV; borated_polyethylene H1_elastic
+after_scattering: (-28.74806, -47.68764, 106.20649) cm; E=1.56177e-09 MeV; borated_polyethylene H1_elastic
+collision: (-28.73035, -47.68285, 106.14706) cm; E=1.56177e-09 MeV; borated_polyethylene B10_nalpha
+absorption: (-28.73035, -47.68285, 106.14706) cm; E=1.56177e-09 MeV; borated_polyethylene B10_nalpha

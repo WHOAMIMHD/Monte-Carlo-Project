@@ -1,0 +1,38 @@
+3D geometry intersection checks; distances in cm
+
+Planar detector crossing
+  Calculated: (2.0, 4.0)
+  Expected:   (2.0, 4.0)
+  Passed: True
+
+3D detector crossing
+  Calculated: (3.333333333333334, 6.666666666666665)
+  Expected:   (3.3333333333333335, 6.666666666666667)
+  Passed: True
+
+Planar iron crossing
+  Calculated: (3.0, 13.0)
+  Expected:   (3.0, 13.0)
+  Passed: True
+
+3D iron crossing
+  Calculated: (5.0, 21.666666666666668)
+  Expected:   (5.0, 21.666666666666668)
+  Passed: True
+
+3D reverse iron crossing
+  Calculated: (8.333333333333334, 25.0)
+  Expected:   (8.333333333333334, 25.0)
+  Passed: True
+
+Axial flight inside detector cylinder
+  Calculated: ()
+  Expected:   ()
+  Passed: True
+
+Axial flight inside iron
+  Calculated: ()
+  Expected:   ()
+  Passed: True
+
+All checks passed: True

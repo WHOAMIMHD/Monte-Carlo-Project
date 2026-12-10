@@ -1,0 +1,43 @@
+C-12 cross-section inspection
+Interpolation checked: Lin-Lin
+
+Total
+  Number of rows: 1423
+  Energy range: 9.99999975e-06 to 150000000 eV
+  Repeated adjacent energies: 0
+Elastic
+  Number of rows: 920
+  Energy range: 9.99999975e-06 to 150000000 eV
+  Repeated adjacent energies: 0
+Capture
+  Number of rows: 452
+  Energy range: 9.99999975e-06 to 150000000 eV
+  Repeated adjacent energies: 0
+Inelastic
+  Number of rows: 404
+  Energy range: 4812998 to 150000000 eV
+  Repeated adjacent energies: 0
+
+Inelastic threshold: 4.812998 MeV
+Threshold check passed: True
+Shared range: 9.99999975e-12 to 150 MeV
+Negative residuals beyond numerical tolerance: 0
+Minimum residual: -1.45129371e-06 barns
+Energy at minimum residual: 5415000 eV
+Maximum residual: 4.90789000e-01 barns
+Energy at maximum residual: 20000010 eV
+Minimum relative residual: -0.00011697%
+Energy there: 5415000 eV
+Maximum relative residual: 66.30577066%
+Energy there: 150000000 eV
+
+Selected energies:
+Energy_MeV | Total_b | Elastic_b | Capture_b | Inelastic_b | Remaining/total
+2.53e-08 | 4.951343 | 4.947482 | 0.00386 | 0 | 0.000020%
+1e-06 | 4.7579644 | 4.7573498 | 0.0006145421 | 0 | 0.000001%
+0.1 | 4.4326995 | 4.4326834 | 1.5736704e-05 | 0 | 0.000007%
+1 | 2.6110023 | 2.6109646 | 3.7654134e-05 | 0 | 0.000001%
+2 | 1.7105606 | 1.7105136 | 4.7316625e-05 | 0 | -0.000019%
+5 | 1.2141454 | 1.1685843 | 6.2855868e-05 | 0.045498188 | 0.000007%
+10 | 1.172989 | 0.65676 | 8.8954e-05 | 0.35374 | 13.844976%
+20 | 1.507 | 0.980716 | 0.000211 | 0.39171 | 8.915926%

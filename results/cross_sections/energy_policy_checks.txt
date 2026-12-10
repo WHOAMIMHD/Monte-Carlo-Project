@@ -1,0 +1,12 @@
+Cross-section energy policy checks
+Below minimum: constant endpoint extrapolation
+Above maximum: error
+
+Physical energy: 1e-12 MeV; lookup: 1e-11 MeV; lower endpoint used: True; passed: True
+Physical energy: 1e-11 MeV; lookup: 1e-11 MeV; lower endpoint used: False; passed: True
+Physical energy: 2.53e-08 MeV; lookup: 2.53e-08 MeV; lower endpoint used: False; passed: True
+Physical energy: 2 MeV; lookup: 2 MeV; lower endpoint used: False; passed: True
+Physical energy: 20 MeV; lookup: 20 MeV; lower endpoint used: False; passed: True
+
+Above-range rejection passed: True
+All checks passed: True

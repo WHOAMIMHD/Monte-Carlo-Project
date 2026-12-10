@@ -1,0 +1,25 @@
+Detector results | configuration 30
+Source histories: 150,000
+Seed: 55
+Workers: 6
+Source: isotropic; splitting factor 1
+Histories scoring at detector: 55
+Histories using endpoint lookup: 1
+Total transport loop steps: 3,305,274
+
+Detector counts per source neutron: 1.68666667e-06
+Standard error: 9.44050539e-07
+Relative standard error: 55.97%
+15% RSE goal met: False
+
+Wall time: 1828.598 s
+Average wall time per history: 0.012190655 s
+Parent CPU time: 0.844 CPU-s
+Worker chunk CPU time: 4889.938 CPU-s
+Total measured CPU time: 4890.781 CPU-s
+Wall efficiency, 1 / (SE^2 * wall seconds): 6.136083e+08
+CPU efficiency, 1 / (SE^2 * measured CPU seconds): 2.294200e+08
+
+Wall time includes worker startup and history CSV writing, if enabled.
+Worker CPU time includes material initialization inside the first chunk.
+Worker CPU time excludes process startup, imports and result transfer.

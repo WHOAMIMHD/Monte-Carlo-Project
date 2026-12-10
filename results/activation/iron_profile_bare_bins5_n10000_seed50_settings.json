@@ -1,0 +1,25 @@
+{
+  "configuration": "bare",
+  "configuration_index": 0,
+  "seed": 50,
+  "edges": [
+    45.0,
+    47.0,
+    49.0,
+    51.0,
+    53.0,
+    55.0
+  ],
+  "maximum_events": 100000,
+  "histories": 10000,
+  "workers": 6,
+  "wall_seconds": 39.99790389998816,
+  "products": [
+    "Fe55",
+    "Fe59",
+    "Mn56"
+  ],
+  "estimator": "sampled path length",
+  "source_sampling": "isotropic",
+  "splitting": false
+}

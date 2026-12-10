@@ -1,0 +1,65 @@
+Single-stage particle splitting
+Configuration: 30
+Source histories: 10000
+Seed: 43
+Splitting factor: 10
+Splitting cylinder radius: 2 cm
+H/C temperature: 293.6 K
+H/C thermal switching energy: 1 eV
+Source histories split: 56
+Source histories with a gold path: 24
+Source histories using endpoint lookup: 0
+Total transport loop steps: 271713
+Total absorbed weight: 5605.8
+Total escaped weight: 4394.2
+Runtime: 290.430 seconds
+
+gold_capture
+  Source histories: 10000
+  Nonzero histories: 11
+  Mean per source neutron: 1.30000000e-04
+  Estimated standard error: 4.12126176e-05
+  Relative standard error: 31.702%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit 1/(RSE^2 * seconds): 0.0342598
+
+gold_track_length
+  Source histories: 10000
+  Nonzero histories: 24
+  Mean per source neutron: 1.12801259e-04
+  Estimated standard error: 3.35487180e-05
+  Relative standard error: 29.741%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit 1/(RSE^2 * seconds): 0.0389256
+
+gold_flight_probability
+  Source histories: 10000
+  Nonzero histories: 24
+  Mean per source neutron: 1.25132882e-04
+  Estimated standard error: 3.34672935e-05
+  Relative standard error: 26.745%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit 1/(RSE^2 * seconds): 0.048135
+
+detector
+  Source histories: 10000
+  Nonzero histories: 2
+  Mean per source neutron: 2.00000000e-07
+  Estimated standard error: 1.41414284e-07
+  Relative standard error: 70.707%
+  Precision goal met: False
+  Few scoring histories: uncertainty estimate is provisional.
+
+  Figure of merit 1/(RSE^2 * seconds): 0.00688704
+
+Higher figure of merit indicates better measured precision per time.
+Few scoring histories make this comparison provisional.
+All descendants are grouped into their original source history.
+One split maximum; no Russian roulette.
+Existing physical and boundary-nudge approximations are retained.
